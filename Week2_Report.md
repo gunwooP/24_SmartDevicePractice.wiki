@@ -1,2 +1,2 @@
 # ESP32
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/882a12ca-1b15-43d1-93a0-ce24ca87f4eb)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4c035d21-fc41-4b55-913f-bb1f6240d3ce)
