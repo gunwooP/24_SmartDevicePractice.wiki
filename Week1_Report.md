@@ -29,5 +29,5 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 
 
 
-**SoC(System on Chip): ESP32**
+### SoC(System on Chip)의 대표적인 예: ESP32
 
