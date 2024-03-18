@@ -16,4 +16,5 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 
 ## 컴퓨터 구조
 
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Von_Neumann_Architecture.svg/1920px-Von_Neumann_Architecture.svg.png)
