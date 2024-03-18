@@ -12,3 +12,7 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a518f421-92c3-4722-9f09-564e3b1d2a52)
 
 # Computer Structure
+
+![](https://hongong.hanbit.co.kr/wp-content/uploads/2022/09/%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98-%EA%B5%AC%EC%A1%B0.png)
+
+
