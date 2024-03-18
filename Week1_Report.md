@@ -2,8 +2,8 @@
 P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치, 저장 장치 등의 컴퓨팅 기능을 제공하여 사용자 그룹을 구성하는 사용자 단말이나 컴퓨터 장치
 
 * Computing Power
-* Communication
 * Sensor&Actuator
+* Communication
 
 
 # IoT(Internet of Things)
