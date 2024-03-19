@@ -42,7 +42,7 @@
 
 ## 4️⃣ 시리얼 드라이버 설치
 
-### 1. 장치 관리자(제어판) > 포트(COM & LPT) > CP210X포트 찾기
+### 1. 장치 관리자(제어판) > 포트 > CP210X 찾기
 
 ![스크린샷(7)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a3cc4055-7fff-4907-84c2-18d9e26d6277)
 
