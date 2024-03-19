@@ -1,9 +1,9 @@
 
 ## 1️⃣ arduino ide 2.3.2 설치
 
-https://www.arduino.cc/en/software 
+   https://www.arduino.cc/en/software 
 
-위의 링크에 접속해 다운로드 받기!
+   위의 링크에 접속해 다운로드 받기!
 
 ### 1. 노트북 운영체제에 맞는 옵션 선택
 
