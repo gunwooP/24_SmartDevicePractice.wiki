@@ -6,12 +6,17 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 * Communication
 
 
+
+
+
 # IoT(Internet of Things)
 "사물 인터넷(IoT)은 센서, 처리능력, 소프트웨어 및 기타 기술을 갖춘 물리적 객체(또는 그러한 객체들의 모임)를 의미하며, 인터넷이나 다른 통신 네트워크를 통해 다른 기기와 시스템과 데이터를 연결하고 교환합니다."
 
 
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a518f421-92c3-4722-9f09-564e3b1d2a52)
+
+
 
 
 
@@ -23,9 +28,15 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 
 
 
+
+
 ## 컴퓨터 구조론
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Von_Neumann_Architecture.svg/1920px-Von_Neumann_Architecture.svg.png)
+
+
+
+
 
 
 
@@ -38,6 +49,9 @@ _CPU 내부에 있는 매우 작은 처리 장치이다. 디지털 신호에 대
 **M-Controller**
 
 _세탁기 및 온도 조절기와 같은 스마트 전자 기기 내부의 기본 컴퓨팅 장치이다. 단일 칩에 자체 RAM, ROM, I/O 시스템이 모두 내장된 작은 컴퓨터이다. 디지털 신호를 처리하고 사용자 입력에 응답할 수 있지만 컴퓨팅 용량은 제한적이다._
+
+
+
 
 
 ### SoC(System on Chip): ESP32
