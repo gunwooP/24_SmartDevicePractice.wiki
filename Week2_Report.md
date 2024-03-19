@@ -32,7 +32,7 @@
 
 ![스크린샷(5)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b2e10aaa-0023-44a6-b8cc-f446fe09490b)
 
-### 3. 보드 선택 > _보드 및 포트를 선택하세요._ > 'DOIT ESP32 DEVKIT V1' 검색 후 선택
+### 3. 보드 선택 > _보드 및 포트를 선택하세요._ > 'DOIT ESP32 DEVKIT V1' 선택 후 확인
 
 ## 4️⃣ 시리얼 드라이버 설치
 
