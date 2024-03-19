@@ -29,7 +29,7 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 
 
 
-### M-Processor와 M-Controller의 차이점
+### M-Processor & M-Controller
 
 **M-Processor**
 
