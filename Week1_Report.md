@@ -40,3 +40,4 @@ _세탁기 및 온도 조절기와 같은 스마트 전자 기기 내부의 기�
 
 ### SoC(System on Chip): ESP32
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/122a37c8-7a5f-4e5d-90b1-0a30959c9b9c)
