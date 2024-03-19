@@ -54,6 +54,6 @@
 
 ![스크린샷(9)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/adfd7f4e-4256-4fd7-bdcf-f92bd43cbf0a)
 
-
+내 컴퓨터에서 드라이버 찾아보기 > 
 
 
