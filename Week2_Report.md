@@ -41,6 +41,7 @@
 ### 2. 포트 선택
 
 ## 4️⃣ 시리얼 드라이버 설치
+![7080537_23941](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/13f459c9-635b-4fc3-b240-04c9e7c04061)
 
 
 
