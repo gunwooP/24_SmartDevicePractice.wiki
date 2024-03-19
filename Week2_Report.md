@@ -10,6 +10,11 @@ https://www.arduino.cc/en/software
 
 ![스크린샷(2)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e2f8b98e-f04b-4f00-b4e6-632b6731fc06)
 
+### 2. 
+
+![스크린샷(3)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/32cbee34-e47b-4c4e-b61d-f18daa9e3e2c)
+
+
 ## 2️⃣ ESP32 보드 매니저 설정
 
 ## 3️⃣ 보드 및 포트 선택
