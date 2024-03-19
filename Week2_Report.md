@@ -18,7 +18,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/137f8144-9114-4008-8e33-04db84797d74)
 
-### 4. 설치 확인
+### 4. 파일 탐색기에서 설치 확인
 
 ![스크린샷(4)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ff7f9c82-ef9f-46ff-9df7-7da8792bf477)
 
