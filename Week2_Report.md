@@ -1,5 +1,5 @@
 
-## arduino_ide_2.3.2 설치
+## arduino-ide_2.3.2 설치
 
 ## ESP32 보드 매니저 설정
 
