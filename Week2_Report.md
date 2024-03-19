@@ -67,5 +67,6 @@
 
 ### 2. 보드 및 포트 선택 > 확인 > 업로드
 
-https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f1270578-2399-4bed-b3cd-1279b3aa3edc
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4a058fa5-3dc0-45b7-a8a2-2ecc4b612dd1
+
 
