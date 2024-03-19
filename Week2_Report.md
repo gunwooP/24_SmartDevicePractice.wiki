@@ -50,8 +50,10 @@
 
         https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
-### 3.
+### 3. CP210X 드라이버 업데이트
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2c19af28-7022-4481-b1fa-3474b2350f18)
+![스크린샷(9)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/adfd7f4e-4256-4fd7-bdcf-f92bd43cbf0a)
+
+
 
 
