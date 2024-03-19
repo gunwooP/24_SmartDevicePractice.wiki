@@ -34,6 +34,8 @@
 
 ### 3. 보드 선택 > _보드 및 포트를 선택하세요._ > 'DOIT ESP32 DEVKIT V1' 선택 후 확인
 
+![스크린샷(6)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4ec55db6-4e70-488f-9085-8ce0b677a021)
+
 ## 4️⃣ 시리얼 드라이버 설치
 
 ## 포트 선택
