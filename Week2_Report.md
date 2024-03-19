@@ -25,9 +25,10 @@
 
 ## 2️⃣ ESP32 보드 매니저 설정
 
-### 1.
+### 1. 파일 > 기본 설정 > 추가 보드 관리자 URL
 
-### 2.
+https://[raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json](https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json)
+### 2. 
 
 ### 3.
 
