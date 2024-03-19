@@ -38,7 +38,10 @@
 
 ![스크린샷(6)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4ec55db6-4e70-488f-9085-8ce0b677a021)
 
-### 2. 포트 선택
+### 2. 포트 선택 > _보드 및 포트를 선택하세요._ > 'COM5 Serial Port (USB)' 선택 후 확인
+
+![스크린샷(10)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/274c9fd0-cebc-478d-81d5-fda64eff501c)
+
 
 ## 4️⃣ 시리얼 드라이버 설치
 
