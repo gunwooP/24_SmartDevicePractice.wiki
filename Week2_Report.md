@@ -52,4 +52,6 @@
 
 ### 3.
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2c19af28-7022-4481-b1fa-3474b2350f18)
+
 
