@@ -59,7 +59,7 @@
 ![스크린샷(9)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/adfd7f4e-4256-4fd7-bdcf-f92bd43cbf0a)
  
 
-## 5. Blink 실습 진행
+## 5️⃣ Blink 실습 진행
 
 ### 1. 파일 > 예제 > 01.Basics > Blink
 
@@ -69,7 +69,7 @@
 
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6d02ebfc-0b8f-4d18-8852-4dc91fd8c1ed
 
-## 6. 에러 및 느낀점
+## 6️⃣ 에러 및 느낀점
 
 * 업로드 버튼을 클릭하면 파란색 불빛이 깜박일 줄 알고 기다렸지만 그렇지 않았다. 출력 화면에 Connecting...이 나올 때 ESP32 오른쪽 아래 boot 버튼을 3초 정도 누르니까 파란색 불이 깜박였다. 
 
