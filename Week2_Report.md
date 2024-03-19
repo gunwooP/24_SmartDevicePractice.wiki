@@ -6,7 +6,7 @@ https://www.arduino.cc/en/software
 
 위의 링크에 접속해 다운로드 받기!
 
-## 2️⃣ESP32 보드 매니저 설정
+## 2️⃣ ESP32 보드 매니저 설정
 
 ## 보드 및 포트 선택
 
