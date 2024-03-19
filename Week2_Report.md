@@ -18,6 +18,8 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/137f8144-9114-4008-8e33-04db84797d74)
 
+![스크린샷(4)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c48213e9-7575-44b3-bceb-44d439482cdf)
+
 
 ## 2️⃣ ESP32 보드 매니저 설정
 
