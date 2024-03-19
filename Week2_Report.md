@@ -67,4 +67,5 @@
 
 ### 2. 보드 및 포트 선택 > 확인 > 업로드
 
-![]("C:\Users\alfkj\Documents\카카오톡 받은 파일\Blink.mp4")
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f1270578-2399-4bed-b3cd-1279b3aa3edc
+
