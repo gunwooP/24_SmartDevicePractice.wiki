@@ -14,7 +14,7 @@ https://www.arduino.cc/en/software
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4b4d79e8-7a45-4c12-9d4e-f5fe31f3c7e0)
 
-### 3. 
+### 3. 따로 설정할 내용없이 계속 ---
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/137f8144-9114-4008-8e33-04db84797d74)
 
