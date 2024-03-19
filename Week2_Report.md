@@ -28,7 +28,7 @@
 ### 1. 파일 > 기본 설정 > 추가 보드 관리자 URL
 
              https://[raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
-### 2. 
+### 2. 보드매니저 > 필터 검색... > esp32 by Espressif Systems 검색 후 설치
 
 ### 3.
 
