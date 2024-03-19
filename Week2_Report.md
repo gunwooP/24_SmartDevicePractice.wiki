@@ -30,6 +30,8 @@
              https://[raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 ### 2. 보드매니저 > 필터 검색... > esp32 by Espressif Systems 검색 후 설치
 
+![스크린샷(5)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/11a61748-f344-4f2e-ba5d-f00afc1a953d)
+
 ### 3.
 
 ### 4.
