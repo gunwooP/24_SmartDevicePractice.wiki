@@ -29,7 +29,7 @@ P2P통신 인터페이스를 지원하고 서비스, 데이터, 입출력 장치
 
 
 
-## M-Processor와 M-Controller의 차이점
+### M-Processor와 M-Controller의 차이점
 
 ### M-Processor
 _CPU 내부에 있는 매우 작은 처리 장치이다. 디지털 신호에 대해 다양한 산술 및 논리 기능을 수행하는 컴퓨터 칩의 딘일 집적 회로이다. 수십 개의 M-Processor가 고성능 서버 내에서 함께 작동하여 데이터 처리 및 분석을 수행합니다._
