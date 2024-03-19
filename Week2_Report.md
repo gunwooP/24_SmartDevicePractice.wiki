@@ -32,7 +32,8 @@
 
 ![스크린샷(5)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b2e10aaa-0023-44a6-b8cc-f446fe09490b)
 
-## 3️⃣ 보드 및 포트 선택
+### 3. 보드 및 포트 선택
+## 3️⃣ 시리얼 드라이버 설치
 
 ## 4️⃣ 시리얼 드라이버 설치
 
