@@ -69,7 +69,8 @@
 
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6d02ebfc-0b8f-4d18-8852-4dc91fd8c1ed
 
+## 6. 에러 및 느낀점
 
-
+업로드 하면 파란불이 깜박일줄 알고 기다렸지만 그렇지 않았다. Connecting...이 뜰때 esp32 오른쪽 boot버튼을 꾹 3초이상 누르니까 해결되었다. 직접 기기를 노트북에 연결해서 실습을 해보니 신기하고 성공하니 뿌듯했다.
 
 
