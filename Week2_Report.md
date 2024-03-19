@@ -2,6 +2,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/19e3abd9-9b9d-4625-be61-6541cfb0eb6a)
 
+https://www.arduino.cc/en/software에서 다운로드 받는다!
 ## ESP32 보드 매니저 설정
 
 ## 보드 및 포트 선택
