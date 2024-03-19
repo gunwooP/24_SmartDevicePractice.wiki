@@ -1,3 +1,4 @@
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/19e3abd9-9b9d-4625-be61-6541cfb0eb6a)
 ## 1️⃣ arduino ide 2.3.2 설치
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/19e3abd9-9b9d-4625-be61-6541cfb0eb6a)
