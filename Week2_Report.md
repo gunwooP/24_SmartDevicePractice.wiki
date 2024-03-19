@@ -38,12 +38,10 @@
 
 ![스크린샷(6)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4ec55db6-4e70-488f-9085-8ce0b677a021)
 
-### 
+### 2. 포트 선택
 
-## 3️⃣
 ## 4️⃣ 시리얼 드라이버 설치
 
-## 포트 선택
 
-## Blink예제 실행
+
 
