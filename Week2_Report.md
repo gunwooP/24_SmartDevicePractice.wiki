@@ -6,9 +6,9 @@ https://www.arduino.cc/en/software
 
 위의 링크에 접속해 다운로드 받기!
 
-### 1. 노트북에 맞는 옵션 선택
+### 1. 노트북 운영체제에 맞는 옵션 선택
 
-
+![스크린샷(2)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e2f8b98e-f04b-4f00-b4e6-632b6731fc06)
 
 ## 2️⃣ ESP32 보드 매니저 설정
 
