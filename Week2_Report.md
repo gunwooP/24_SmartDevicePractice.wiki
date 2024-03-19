@@ -1,8 +1,6 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/19e3abd9-9b9d-4625-be61-6541cfb0eb6a)
 ## 1️⃣ arduino ide 2.3.2 설치
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/19e3abd9-9b9d-4625-be61-6541cfb0eb6a)
-
 https://www.arduino.cc/en/software 
 
 위의 링크에 접속해 다운로드 받기!
