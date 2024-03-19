@@ -12,8 +12,9 @@ https://www.arduino.cc/en/software
 
 ### 2. JUST DOWNLOAD!
 
-![스크린샷(3)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/32cbee34-e47b-4c4e-b61d-f18daa9e3e2c)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4b4d79e8-7a45-4c12-9d4e-f5fe31f3c7e0)
 
+### 3. 
 
 ## 2️⃣ ESP32 보드 매니저 설정
 
