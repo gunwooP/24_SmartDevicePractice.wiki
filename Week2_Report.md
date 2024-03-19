@@ -59,4 +59,4 @@
 ![스크린샷(9)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/adfd7f4e-4256-4fd7-bdcf-f92bd43cbf0a)
  
 
-
+## 5. Blink 실습 진행
