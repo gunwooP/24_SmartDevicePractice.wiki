@@ -16,6 +16,9 @@ ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블
 
 ### 회로 연결하기
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e992375a-3ca7-4fa3-937b-d85139cff5cb)
+
+
 ## 3. 아날로그 출력
 
 ### 준비물
