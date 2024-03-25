@@ -36,7 +36,6 @@ ESP32, ESP32 확장 실드, LED 모듈, , 가변 저항 모듈, 점퍼 케이블
 
 ### 회로 연결하기
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/334f12a8-a19e-489b-a8d0-cd30f1677697)
 
 
 ### 회로
