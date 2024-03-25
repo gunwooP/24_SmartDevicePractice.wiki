@@ -15,6 +15,8 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 ![스크린샷(13)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/97c967b8-383a-4064-83ca-28c8f2884730)
 
+### 실습 결과 영상
+
 ## 2. 디지털 입력
 
 * ### 준비물
@@ -30,6 +32,7 @@ ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블
 
 ![스크린샷(17)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f3c1f882-edbc-42fa-8949-bf55cffa58d6)
 
+### 실습 결과 영상
 
 ## 3. 아날로그 출력
 
@@ -46,6 +49,8 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 ![스크린샷(16)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/25e55447-2835-44e5-a27f-52fb05504255)
 
+### 실습 결과 영상
+
 ## 4. 아날로그 입력
 
 * ### 준비물
@@ -60,6 +65,8 @@ ESP32, ESP32 확장 실드, LED 모듈, , 가변 저항 모듈, 점퍼 케이블
 * ### Arduiono 코드
 
 ![스크린샷(18)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ec0b9b1e-c0ed-4d19-b6c6-b542ca8bbdfc)
+
+### 실습 결과 영상
 
 ### 회로
 
