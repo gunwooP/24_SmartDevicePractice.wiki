@@ -1,1 +1,1 @@
-# ESP32 GPIO 입출력
+# ESP32 GPIO
