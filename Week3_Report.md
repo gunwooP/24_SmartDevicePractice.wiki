@@ -2,16 +2,16 @@
 
 ## 1. 디지털 출력
 
-### 준비물
+* ### 준비물
 ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
-### 회로 연결하기
+* ### 회로 연결하기
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8e1ac6f9-37c6-434e-91b7-7474f910e6b8)
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cd8ed654-2449-4fec-a895-a332b53ccc5d)
 
-### Arduiono 코드
+* ### Arduiono 코드
 
 ![스크린샷(13)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/97c967b8-383a-4064-83ca-28c8f2884730)
 
