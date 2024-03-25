@@ -6,6 +6,7 @@
 ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 ### 회로 연결하기
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/34945370-d6c0-425c-9811-9fa496e8ca5d)
 
 ## 2. 디지털 입력
 
