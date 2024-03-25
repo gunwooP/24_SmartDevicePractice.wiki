@@ -41,6 +41,8 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 * ### Arduiono 코드
 
+![스크린샷(16)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/25e55447-2835-44e5-a27f-52fb05504255)
+
 ## 4. 아날로그 입력
 
 * ### 준비물
