@@ -59,6 +59,8 @@ ESP32, ESP32 확장 실드, LED 모듈, , 가변 저항 모듈, 점퍼 케이블
 
 * ### Arduiono 코드
 
+![스크린샷(18)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ec0b9b1e-c0ed-4d19-b6c6-b542ca8bbdfc)
+
 ### 회로
 
 ### PWM
