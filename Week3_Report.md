@@ -13,6 +13,8 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 ### 전체 코드
 
+![스크린샷(13)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b6599739-34e0-4d33-8966-a17688324641)
+
 ## 2. 디지털 입력
 
 ### 준비물
