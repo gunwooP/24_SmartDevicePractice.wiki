@@ -1,1 +1,1 @@
-# ESP32 GPIO
+# ESP32 GPI/O
