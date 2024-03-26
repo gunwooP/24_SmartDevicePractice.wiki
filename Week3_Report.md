@@ -19,7 +19,7 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/de3a2eda-4ecd-4932-9280-69c4e39076ec
 
-## 2️⃣ 디지털 입력
+## Ⅱ 디지털 입력
 
 * ### 준비물
 ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블
@@ -38,7 +38,7 @@ ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블
 
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d5172ac0-c737-420e-92f6-93cc49f3ab9b
 
-## 3️⃣ 아날로그 출력
+## Ⅲ 아날로그 출력
 
 * ### 준비물
 ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
@@ -57,7 +57,7 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ea61764c-1857-4e6d-9449-721e21828e07
 
-## 4️⃣ 아날로그 입력
+## Ⅳ 아날로그 입력
 
 * ### 준비물
 ESP32, ESP32 확장 실드, LED 모듈, , 가변 저항 모듈, 점퍼 케이블
