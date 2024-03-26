@@ -74,6 +74,8 @@ ESP32, ESP32 확장 실드, LED 모듈, , 가변 저항 모듈, 점퍼 케이블
 
 * ### 실습 결과 영상
 
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-4fc6-999d-95f5b862f6a6
+
 ### 회로
 
 ### PWM
