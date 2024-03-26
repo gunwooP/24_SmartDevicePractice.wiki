@@ -97,6 +97,8 @@ _: 펄스 폭 변조 (Pulse Width Modulation)_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d00ca9ad-53e4-4452-b99f-44d4d950badc)
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/710e54bb-2d89-40ca-b0ce-1410c32ff2e1)
+
 ### 4. 가변저항
 _: 전자회로에서 저항값을 임의로 바꿀 수 있는 저항기 (Potentiometer)_
 
