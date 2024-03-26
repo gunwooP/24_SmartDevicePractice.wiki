@@ -85,3 +85,4 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-
 ### 가변저항
 
 ### 옴의 법칙
+회로를 통과해 흐르는 전류는 회로의 양단에 가해진 전압에 비례한다는 규칙
