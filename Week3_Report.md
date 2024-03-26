@@ -82,6 +82,9 @@ _: 공급된 전압에 대한 전류가 여러가지_
 _전기적 소자, 전자적 소자들이 서로_
 
 _연결되어 상호작용하는 시스템_
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/096d4cb6-1bb1-463a-bed4-1a3eb5c8000e)
+
 ### 2. 해상도
 _: 종이나 스크린 등에 표현된 그림이나_
 
