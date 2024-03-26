@@ -1,6 +1,6 @@
 # ESP32 GPIO
 _: General-Purpose Input/Output (다용도 입출력 )_
-## 1️⃣ 디지털 출력
+## Ⅰ 디지털 출력
 
 * ### 준비물
 ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
