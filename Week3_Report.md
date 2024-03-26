@@ -36,6 +36,8 @@ ESP32, ESP32 확장 실드, LED 모듈, 버튼 모듈, 점퍼 케이블
 
 * ### 실습 결과 영상
 
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8dff4b81-571b-41f3-922e-e97113315100
+
 ## 3. 아날로그 출력
 
 * ### 준비물
