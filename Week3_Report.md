@@ -86,3 +86,5 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-
 
 ### 옴의 법칙
 _: 회로를 통과해 흐르는 전류는 회로의 양단에 가해진 전압에 비례한다는 규칙_
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/694465a7-6385-41ca-9918-32b623748b29)
