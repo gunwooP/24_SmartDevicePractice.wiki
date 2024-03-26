@@ -79,6 +79,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-
 ### 회로
 
 ### PWM
+_: 펄스 폭 변조 (Pulse Width Modulation)_
 
 ### 해상도
 
