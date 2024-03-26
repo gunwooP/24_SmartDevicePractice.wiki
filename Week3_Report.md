@@ -85,6 +85,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-
 ### 가변저항
 _: 전자회로에서 저항값을 임의로 바꿀 수 있는 저항기 (Potentiometer)_
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2c0a494d-adbe-4fcc-b19d-a6abe27a9c0b)
+
 ### 옴의 법칙
 _: 회로를 통과해 흐르는 전류는 회로의 양단에 가해진 전압에 비례한다는 규칙_
 
