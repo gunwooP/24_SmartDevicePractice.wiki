@@ -1,5 +1,5 @@
 # ESP32 GPIO
-**다용도 입출력(General-Purpose Input/Output)**
+_다용도 입출력(General-Purpose Input/Output)_
 ## 1. 디지털 출력
 
 * ### 준비물
