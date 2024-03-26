@@ -1,4 +1,4 @@
-# ESP32 GPIO
+# ESP32 GPIO 실습
 _: General-Purpose Input/Output (다용도 입출력 )_
 ## Ⅰ 디지털 출력
 
