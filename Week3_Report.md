@@ -53,7 +53,7 @@ ESP32, ESP32 확장 실드, LED 모듈, 점퍼 케이블
 
 * ### 실습 결과 영상
 
-Uploading Analog Output.mp4…
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ea61764c-1857-4e6d-9449-721e21828e07
 
 ## 4. 아날로그 입력
 
