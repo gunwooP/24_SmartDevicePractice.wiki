@@ -79,8 +79,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9485f1d9-4723-
 ### 회로
 
 ### 해상도
-_: 종이나 스크린 등에 표현된 그림이나 글씨 따위가_
-_표현된 섬세함의 정도 (Display Resolution)_
+_: 종이나 스크린 등에 표현된 그림이나 글씨 따위가 표현된 섬세함의 정도 (Display Resolution)_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/49fc12b6-33bb-458f-8588-487b73421001)
 
