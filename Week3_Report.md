@@ -83,7 +83,7 @@ _소자들이 서로 연결되어 상호작용하는 시스템 (Circuit)_
 ### 해상도
 _: 종이나 스크린 등에 표현된 그림이나_
 
-         _글씨 따위가 표현된 섬세함의 정도 (Display Resolution)_
+_글씨 따위가 표현된 섬세함의 정도 (DR)_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/49fc12b6-33bb-458f-8588-487b73421001)
 
