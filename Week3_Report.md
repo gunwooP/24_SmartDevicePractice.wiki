@@ -84,8 +84,8 @@ _: 펄스 폭 변조 (Pulse Width Modulation)_
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d00ca9ad-53e4-4452-b99f-44d4d950badc)
 
 ### 해상도
-_: 종이나 스크린 등에 표현된 그림이나 글씨 따위가 표현된 _
-  _섬세함의 정도 (Display Resolution)_
+_: 종이나 스크린 등에 표현된 그림이나 글씨 따위가 _
+표현된_섬세함의 정도 (Display Resolution)_
 ### 가변저항
 _: 전자회로에서 저항값을 임의로 바꿀 수 있는 저항기 (Potentiometer)_
 
