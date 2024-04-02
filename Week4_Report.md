@@ -1,11 +1,12 @@
 # BLUETOOTH⏩
 
 ## ✅ 클래식 방식
-### 1. IBT
+파일 > 예제 > BluetoothSerial > SerialToSerialIBT
 ### 2. 앱설치
 ### 3. 실행결과
 
 ## ✅ BLE 방식
+### 1. Arduino 코드
 **: Bluetooth Low Energy (저전력 블루투스)**
 
 ### 1. 준비물
