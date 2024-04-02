@@ -11,7 +11,7 @@ _파일 > 예제 > BluetoothSerial > SerialToSerialIBT_
 _나만의 디바이스 이름을 설정해준다 !!_
 
 ### 2. 어플리케이션 설치
-
+_Android > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 ### 3. 실행결과
 
 ## ✅ BLE 방식
