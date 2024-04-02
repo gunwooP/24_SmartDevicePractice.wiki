@@ -56,7 +56,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-
      
 ### 2. 어플리케이션 설치
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f468c975-bc93-466d-bebe-efd294a4ed0f)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d2faa02d-4da3-4a84-92e6-292c0062f9eb)
 
 ### 3. BLE 통신으로 RGB제어
 
