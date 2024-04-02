@@ -22,11 +22,11 @@ _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 ### 4. 데이터 송수신 실행 결과
 _App > Menu > Devices > PARK-BT-Slave_
 
-* _스마트폰 -> ESP32_
+* **스마트폰 -> ESP32**
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/491a68dd-e35b-48e4-b01e-c4babb5700a2)
 
-* _ESP32 -> 스마트폰_
+* **ESP32 -> 스마트폰**
 
 ![스크린샷(30)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4de3660f-e6b3-4009-bbd7-bd788bfaf018)
 
