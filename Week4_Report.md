@@ -30,7 +30,7 @@ _App > Menu > Devices > PARK-BT-Slave_
 
 ![스크린샷(30)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4de3660f-e6b3-4009-bbd7-bd788bfaf018)
 
-## ✅ BLE 방식 (모듈)
+## ✅ BLE 방식(모듈)
 **: Bluetooth Low Energy (저전력 블루투스)**
 
 ### 1. 준비물
