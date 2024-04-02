@@ -54,5 +54,5 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-
         
 ![스크린샷(35)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8cddeacf-4570-48e8-852c-5768c341caad)
      
-### 2.
+### 2. 어플리케이션 설치
 ### 3.
