@@ -8,7 +8,7 @@ _파일 > 예제 > BluetoothSerial > SerialToSerialIBT_
 
 ![스크린샷(24)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dad6a47e-6b0c-4b4f-a439-1dabd36272e2)
 
-"ESP-32
+나만의 디바이스 이름을 설정한다.
 ### 2. 앱설치
 ### 3. 실행결과
 
