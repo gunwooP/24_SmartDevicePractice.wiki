@@ -50,6 +50,7 @@ _ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블_
 https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-4f96-a15f-aed4eacfc8d7
 
 ## ✅ BLE 방식(통신)
-### 1.
+### 1. Arduino 코드
+                 
 ### 2.
 ### 3.
