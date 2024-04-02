@@ -24,6 +24,7 @@ _App > Menu > Devices > PARK-BT-Slave_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/491a68dd-e35b-48e4-b01e-c4babb5700a2)
 
+스마트
 ![스크린샷(30)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4de3660f-e6b3-4009-bbd7-bd788bfaf018)
 
 ## ✅ BLE 방식
