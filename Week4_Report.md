@@ -58,4 +58,4 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f468c975-bc93-466d-bebe-efd294a4ed0f)
 
-### 3. BLE 통신을 이용한 RGB제어
+### 3. BLE 통신으로 RGB제어
