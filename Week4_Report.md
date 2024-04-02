@@ -15,7 +15,7 @@ _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/10a36841-d55b-420c-b8a5-d091f2ad7474)
 
-### 3. 블루투스 기기 등록(페어링)
+### 3. 블루투스 기기 등록
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/474329c9-a054-4164-8562-7d02e156ff3c)
 
