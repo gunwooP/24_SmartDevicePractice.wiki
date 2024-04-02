@@ -3,4 +3,4 @@
 ## 1. 클래식 방식 
 
 ## 2. BLE 방식
-_Bluetooth Low Energy(저전력 블루투스)_
+**: Bluetooth Low Energy (저전력 블루투스)**
