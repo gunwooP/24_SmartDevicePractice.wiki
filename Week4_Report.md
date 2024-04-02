@@ -59,3 +59,14 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f468c975-bc93-466d-bebe-efd294a4ed0f)
 
 ### 3. BLE 통신으로 RGB제어
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/919f7a55-052e-4125-9a44-e21e2fa97373)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6c5c8465-c12e-428f-810a-2eae28ae119d)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/105b79e8-0936-4fbc-9aa8-6c0017c9fb9d)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ff02883c-3a8a-4c78-8cac-dc792fc1395d)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0636f611-49c0-4106-9c89-c270abda3864)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d5566b85-7669-49bb-9e47-0273d9fce928)
+
+
+
+
