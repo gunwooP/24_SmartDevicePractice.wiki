@@ -22,6 +22,10 @@ _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 ### 4. 데이터 송수신 실행 결과
 _App > Menu > Devices > PARK-BT-Slave_
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/491966b3-05b3-4827-b518-291fac4fbb1c)
+
+![스크린샷(28)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/15878f0b-100c-4f73-aa36-00b66dd0fd85)
+
 
 ## ✅ BLE 방식
 **: Bluetooth Low Energy (저전력 블루투스)**
