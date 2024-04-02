@@ -19,7 +19,7 @@ _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/474329c9-a054-4164-8562-7d02e156ff3c)
 
-### 3. 실행결과
+### 4. 데이터 송수신 실행 결과
 
 ## ✅ BLE 방식
 **: Bluetooth Low Energy (저전력 블루투스)**
