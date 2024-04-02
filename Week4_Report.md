@@ -51,6 +51,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-
 
 ## ✅ BLE 방식(통신)
 ### 1. Arduino 코드
-                 
+        
+![스크린샷(35)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8cddeacf-4570-48e8-852c-5768c341caad)
+     
 ### 2.
 ### 3.
