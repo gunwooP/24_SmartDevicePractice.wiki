@@ -13,7 +13,7 @@ _나만의 디바이스 이름을 설정해준다 !!_
 ### 2. 어플리케이션 설치
 _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
 
-### 3. 블루투스 페어링 및 기기 등록
+### 3. 블루투스 페어링(기기 등록)
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/10a36841-d55b-420c-b8a5-d091f2ad7474)
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/474329c9-a054-4164-8562-7d02e156ff3c)
