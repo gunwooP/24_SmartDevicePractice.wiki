@@ -1,4 +1,4 @@
-# BLUETOOTH
+# BLUETOOTH ⏩
 
 ## ✅ 클래식 방식
 ### 1. ㅁㄴㅇㄻㄴㅇ
