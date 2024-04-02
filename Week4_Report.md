@@ -3,6 +3,9 @@
 ## ✅ 클래식 방식
 ### 1. Arduino 코드
 _파일 > 예제 > BluetoothSerial > SerialToSerialIBT_
+
+![스크린샷(25)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e0e83a30-8ea4-4d29-acaa-c75c60622560)
+
 ### 2. 앱설치
 ### 3. 실행결과
 
