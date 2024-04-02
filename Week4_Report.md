@@ -47,6 +47,5 @@ _ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블_
 ![스크린샷(32)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/90291b6b-d272-4fa4-99b9-3a58236b6ba3)
 ![스크린샷(33)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c4656b2c-b983-44a3-bdfc-ecd7f5bb5bdd)
 
-https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/59e3252b-ffb8-4aba-ad52-bfaf98244df1
-
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a2979b42-8d90-4f96-a15f-aed4eacfc8d7
 
