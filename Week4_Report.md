@@ -12,6 +12,10 @@ _나만의 디바이스 이름을 설정해준다 !!_
 
 ### 2. 어플리케이션 설치
 _Android 폰 > Play 스토어 > Serial Bluetooth Terminal 검색 후 설치_
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/474329c9-a054-4164-8562-7d02e156ff3c)
+
+_블루투스 페어링 및 기기등록_
 ### 3. 실행결과
 
 ## ✅ BLE 방식
