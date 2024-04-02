@@ -35,50 +35,8 @@ _ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블_
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/557924d9-8519-418a-9667-0c1ccb73bc28)
 
 ### 3. RGB모듈 제어
+![스크린샷(26)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/1b5f7bc0-75c5-4b4c-8a94-7c9a3fe60e74)
 
-                   #define RED_PIN 4   // 빨간색 핀
-                   #define GREEN_PIN 15 // 초록색 핀
-                   #define BLUE_PIN 2  // 파란색 핀
+![스크린샷(27)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/12a43a89-4dee-4c83-b4ba-fbf15a5cef01)
 
-                   void setup() {
-                     pinMode(RED_PIN, OUTPUT);
-                     pinMode(GREEN_PIN, OUTPUT);
-                     pinMode(BLUE_PIN, OUTPUT);
-  
-                     // 모든 핀을 HIGH로 설정하여 LED를 꺼진 상태로 초기화합니다.
-                     digitalWrite(RED_PIN, HIGH);
-                     digitalWrite(GREEN_PIN, HIGH);
-                     digitalWrite(BLUE_PIN, HIGH);
-                  }
-
-                  void loop() {
-                    // 빨강
-                    analogWrite(RED_PIN, 0);
-                    analogWrite(GREEN_PIN, 255);
-                    analogWrite(BLUE_PIN, 255);
-                    delay(1000);
-
-                    // 초록
-                    analogWrite(RED_PIN, 255);
-                    analogWrite(GREEN_PIN, 0);
-                    analogWrite(BLUE_PIN, 255);
-                    delay(1000);
-
-                    // 파랑
-                    analogWrite(RED_PIN, 255);
-                    analogWrite(GREEN_PIN, 255);
-                    analogWrite(BLUE_PIN, 0);
-                    delay(1000);
-
-                    // 백색
-                    analogWrite(RED_PIN, 0);
-                    analogWrite(GREEN_PIN, 0);
-                    analogWrite(BLUE_PIN, 0);
-                    delay(1000);
-
-                    // 끄기
-                    analogWrite(RED_PIN, 255);
-                    analogWrite(GREEN_PIN, 255);
-                    analogWrite(BLUE_PIN, 255);
-                    delay(1000);
-                  }
+            
