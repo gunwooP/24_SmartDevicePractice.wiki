@@ -9,6 +9,6 @@
 **: Bluetooth Low Energy (저전력 블루투스)**
 
 ### 1. 준비물
-ESP32, ESP32 확장 실드, RGB LED 모듈
+_ESP32, ESP32 확장 실드, RGB LED 모듈_
 ### 2. 회로 연결
 ### 3. RGB모듈 제어
