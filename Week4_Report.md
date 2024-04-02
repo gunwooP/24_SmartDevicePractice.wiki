@@ -44,3 +44,5 @@ _ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블_
 ### 3. RGB모듈 제어
 
 ![스크린샷(31)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/356680ae-3b3e-4ba8-9e23-4ccd810d32fc)
+![스크린샷(32)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/90291b6b-d272-4fa4-99b9-3a58236b6ba3)
+
