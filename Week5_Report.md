@@ -83,3 +83,9 @@ _Style > Color > Size 순_
 * _WWW(World Wide Web)의 창시자_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5177f806-f6e2-4d8e-8c29-5fe0e8aed7ec)
+
+## ✅✅✅ OSI 7 Layer
+
+
+
+
