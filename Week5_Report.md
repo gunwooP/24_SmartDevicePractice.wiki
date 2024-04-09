@@ -100,6 +100,8 @@ _2. 데이터링크_
 
 _1. 물리_
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ac09a241-ef36-4820-9656-47d8f9406201)
+
 
 
 
