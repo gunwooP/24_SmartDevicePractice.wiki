@@ -106,6 +106,8 @@ _1. 물리: 허브_
 
 ## ✅✅✅✅ DHCP란 ??
 
+= Dynamic Host Configuration Protocol
+
 * _네트워크 장치에 자동으로 IP 주소를 할당하는 프로토콜_
 * _네트워크 관리를 간소화하고 IP 주소 사용을 효율적으로 만듦_
 
