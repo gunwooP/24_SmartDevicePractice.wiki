@@ -63,6 +63,12 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 
 ## Arduino Code
 
+    const char index_html[] PROGMEM = R"rawliteral(
+    <p style="font-family: georgia"> Hello from ESP32!</p>
+    <p style="color: red"> Hello from ESP32!</p>
+    <p style="font-size: 300%"> Hello from ESP32!</p> 
+    )rawliteral";
+
 ## ✅ 출력 결과
 
 ![스크린샷(41)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f137ec31-381a-4c76-8cab-85e15e529a02)
