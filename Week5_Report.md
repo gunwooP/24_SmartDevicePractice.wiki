@@ -67,6 +67,8 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 
 ![스크린샷(41)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f137ec31-381a-4c76-8cab-85e15e529a02)
 
+_Style > Color > Size 순_
+
 # ⌚강의 내용 정리
 ## ✅✅ 팀 버너스 리
 
