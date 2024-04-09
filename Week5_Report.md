@@ -58,6 +58,8 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 ![스크린샷(38)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9aa6995c-da58-4dbc-8a95-f312f25c7d0c)
 
 # ⌛HTML 글씨 변경
+## Arduino 코드
+## ✅출력결과
 # ⌚강의 내용 정리
 ## 팀 버너스 리
 
