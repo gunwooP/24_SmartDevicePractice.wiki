@@ -42,5 +42,6 @@
     }
 ## 안드로이드 모바일 핫스팟 연결
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/32244b3b-6407-4336-b0ae-5393be6722e9)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5a772a3a-5aa1-4852-aa52-91cecd144e20)
+
 
