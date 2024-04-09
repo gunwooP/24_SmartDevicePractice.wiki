@@ -65,6 +65,6 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 
 * _WWW(World Wide Web)의 창시자_
 
-* _"인터넷이 곧 인권입니다"_
+* _" 인터넷이 곧 인권입니다 "_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5177f806-f6e2-4d8e-8c29-5fe0e8aed7ec)
