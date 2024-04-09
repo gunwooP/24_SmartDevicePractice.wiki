@@ -61,8 +61,8 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 # ⌚강의 내용 정리
 ## 팀 버너스 리
 
-* 영국의 컴퓨터 과학자
+* _영국의 컴퓨터 과학자_
 
-* WWW(World Wide Web) 창시자
+* _WWW(World Wide Web) 창시자_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5177f806-f6e2-4d8e-8c29-5fe0e8aed7ec)
