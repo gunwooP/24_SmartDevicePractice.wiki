@@ -60,4 +60,4 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 # ⌛HTML 글씨 변경
 # ⌚강의 내용 정리
 ## 팀 버너스 리
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a348ec9d-299c-42b1-9856-0ff68b1db7b2)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/bfe16bea-2201-4d99-bab9-a3b57650f5af)
