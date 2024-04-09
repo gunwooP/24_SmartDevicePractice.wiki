@@ -44,6 +44,7 @@
 **Wi-Fi의 SSID와 PW를 수정하고 업로드한다.**
 
 _SSID: AndroidHotspot8301_
+
   _PW: 12345678_
 ## 모바일 핫스팟 연결
 
