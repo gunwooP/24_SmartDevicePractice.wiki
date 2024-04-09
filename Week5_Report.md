@@ -86,6 +86,8 @@ _Style > Color > Size 순_
 
 ## ✅✅✅ OSI 7 Layer
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4bb5bc6f-3034-493c-a6a7-a672d0605769)
+
 _7. 응용_
 
 _6. 표현_
@@ -100,7 +102,6 @@ _2. 데이터링크_
 
 _1. 물리_
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ac09a241-ef36-4820-9656-47d8f9406201)
 
 
 
