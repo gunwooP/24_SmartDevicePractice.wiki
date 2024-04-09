@@ -47,3 +47,8 @@
 ## 시리얼 모니터에서 IP 주소 확인
 
 ![스크린샷(37)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/65ddb5d2-405c-453a-a9a7-f3e91ab19ec5)
+
+## 웹 서버
+
+![스크린샷(38)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9aa6995c-da58-4dbc-8a95-f312f25c7d0c)
+
