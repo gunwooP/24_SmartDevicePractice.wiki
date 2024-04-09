@@ -50,7 +50,7 @@ _SSID: AndroidHotspot8301_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5a772a3a-5aa1-4852-aa52-91cecd144e20)
 
-_안드로이드 모바일 기기를 통해 핫스팟을 켜서 _
+__안드로이드 모바일 기기를 통해 핫스팟을 켜서__
 ## IP 주소 확인
 
 ![스크린샷(37)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/65ddb5d2-405c-453a-a9a7-f3e91ab19ec5)
