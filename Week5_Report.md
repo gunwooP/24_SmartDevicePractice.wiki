@@ -41,4 +41,5 @@
       server.handleClient();                         // 클라이언트의 요청을 처리합니다.
     }
 ## 모바일 핫스팟 연결
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/1017bfec-40d3-4625-bb81-b7d6bd32e638)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/32244b3b-6407-4336-b0ae-5393be6722e9)
+
