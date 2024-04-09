@@ -40,6 +40,8 @@
     void loop() {
       server.handleClient();                         // 클라이언트의 요청을 처리합니다.
     }
+
+SSID
 ## 모바일 핫스팟 연결
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5a772a3a-5aa1-4852-aa52-91cecd144e20)
