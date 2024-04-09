@@ -17,26 +17,26 @@
 
       WiFi.begin(ssid, password);                    // Wi-Fi에 연결합니다.
       Serial.println("Connected to WiFi");           
-  while (WiFi.status() != WL_CONNECTED) {
-    delay(1000);
-    Serial.print(".");
-  }
+      while (WiFi.status() != WL_CONNECTED) {
+        delay(1000);
+        Serial.print(".");
+      }
 
-  server.on("/", handleRoot);                    // "/" 경로에 대한 요청을 handleRoot() 함수로 처리합니다.
+      server.on("/", handleRoot);                    // "/" 경로에 대한 요청을 handleRoot() 함수로 처리합니다.
 
-  while (WiFi.status() != WL_CONNECTED) {        // Wi-Fi 연결이 완료될 때까지 대기합니다.
-      delay(500);
-      Serial.print(".");
-  }
+      while (WiFi.status() != WL_CONNECTED) {        // Wi-Fi 연결이 완료될 때까지 대기합니다.
+          delay(500);
+          Serial.print(".");
+      }
 
-  Serial.println("");
-  Serial.println("WiFi connected.");
-  Serial.println("IP address: ");
-  Serial.println(WiFi.localIP());                // Wi-Fi의 로컬 IP 주소를 출력합니다.
+      Serial.println("");
+      Serial.println("WiFi connected.");
+      Serial.println("IP address: ");
+      Serial.println(WiFi.localIP());                // Wi-Fi의 로컬 IP 주소를 출력합니다.
 
-  server.begin();                                // 서버를 시작합니다.
-}
+       server.begin();                                // 서버를 시작합니다.
+    }
 
-void loop() {
-  server.handleClient();                         // 클라이언트의 요청을 처리합니다.
-}
+    void loop() {
+      server.handleClient();                         // 클라이언트의 요청을 처리합니다.
+    }
