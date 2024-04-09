@@ -55,6 +55,8 @@ _-> 안드로이드 모바일 기기를 통해 핫스팟을 켜서 노트북과 
 
 ![스크린샷(37)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/65ddb5d2-405c-453a-a9a7-f3e91ab19ec5)
 
+**웹 페이지 접속**
+
 ![스크린샷(38)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9aa6995c-da58-4dbc-8a95-f312f25c7d0c)
 
 # ⌛HTML 글씨 변경
