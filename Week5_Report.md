@@ -1,5 +1,5 @@
 # ⏰웹 서버 만들기
-##         ✅ 5-1 Arduino Code
+## ✅ 5-1 Arduino Code
     #include <WiFi.h>        // WiFi 라이브러리를 포함합니다.
     #include <WebServer.h>   // WebServer 라이브러리를 포함합니다.
 
@@ -46,7 +46,7 @@
 _SSID: AndroidHotspot8301_
 
   _PW: 12345678_
-## 모바일 핫스팟 연결
+## ✅ 모바일 핫스팟 연결
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5a772a3a-5aa1-4852-aa52-91cecd144e20)
 
