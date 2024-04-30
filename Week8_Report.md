@@ -78,6 +78,6 @@ _> 명령 프롬프트 창에서 ipconfig 입력_
 
 _--나의 IPv4 주소는_ **192.168.123.105**
 
-### 이미지
+### 이미지 뷰
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b2044f4d-fe02-4d7d-9464-e7c413b4b628)
