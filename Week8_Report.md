@@ -60,8 +60,8 @@ _80번 포트: HTTP (WINDOWS)_
 
 _8080번 포트: HTTP (MAC)_
 
-_22번 포트: SSH_
-
 _23번 포트: TELNET_
+
+_22번 포트: SSH_
 
 ## ✍Port Forwarding
