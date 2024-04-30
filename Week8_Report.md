@@ -14,7 +14,12 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ![스크린샷(48)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6f5c6b50-4829-4c56-9cf7-0449048a4025)
 
-## 온습도 센서값 읽기
+## 온습도 센서값 읽는 함수
+
+          float t = dht.readTemperature();
+
+          float h = dht.readHumidity();
+
 ## Port
 
 ## Port Forwarding
