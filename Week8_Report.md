@@ -1,6 +1,7 @@
 # ☝DH11 온습도 실습
 
 ## 준비물
+
 _ESP32, ESP32 확장 실드, DH11 센서 모듈_
 
 ## 회로 연결
@@ -8,7 +9,11 @@ _ESP32, ESP32 확장 실드, DH11 센서 모듈_
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/81d994ac-eee2-4fcb-9194-f9357fd28aa6)
 
 _S, V, G 순서 주의해서 연결하기 !!_
+
 ## 라이브러리 설치
+
+![스크린샷(48)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6f5c6b50-4829-4c56-9cf7-0449048a4025)
+
 ## Port
 
 ## Port Forwarding
