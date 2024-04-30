@@ -74,4 +74,4 @@ _> 명령 프롬프트 창에서 ipconfig 입력_
 
 ![스크린샷(58)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cc02d111-3e43-4491-ae0d-bf8431b5558c)
 
-_나의 IPv4 주소는_ **192.168.123.105**
+_--나의 IPv4 주소는_ **192.168.123.105**
