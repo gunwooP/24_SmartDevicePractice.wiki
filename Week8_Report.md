@@ -31,6 +31,8 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ![스크린샷(54)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/99bfa207-6aa6-40b3-a07d-ff5ef46c9efe)
 
+![스크린샷(55)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d6280bab-f645-4f10-bf78-c8b2776cb370)
+
 ## 시리얼 모니터에서 IP 주소 확인
 
 ![스크린샷(49)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0da39e98-ab24-482b-9c3d-55d5fa47af10)
