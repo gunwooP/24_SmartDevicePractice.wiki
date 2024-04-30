@@ -41,11 +41,11 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ![스크린샷(50)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/907a790a-5653-4fcc-a7ed-890bdb2b9603)
 
-## Port
+## ✍Port
 
 ### 공유기
 _무선 공유기 = Wi-Fi_
 
 
 
-## Port Forwarding
+## ✍Port Forwarding
