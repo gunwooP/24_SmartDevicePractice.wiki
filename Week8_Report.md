@@ -20,7 +20,7 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
           float h = dht.readHumidity();
 
-## 출력 결과
+## 시리얼 모니터 출력 결과
 ## Port
 
 ## Port Forwarding
