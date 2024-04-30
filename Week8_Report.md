@@ -5,6 +5,8 @@ _ESP32, ESP32 확장 실드, DH11 센서 모듈_
 
 ## 회로 연결
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/81d994ac-eee2-4fcb-9194-f9357fd28aa6)
+
 ## Port
 
 ## Port Forwarding
