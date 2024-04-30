@@ -12,7 +12,7 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ## 라이브러리 설치
 
-![스크린샷(48)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6f5c6b50-4829-4c56-9cf7-0449048a4025)
+![스크린샷(56)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/bf804f25-122a-462d-b2ad-5de04fc5700a)
 
 ## 온습도 센서값 읽는 함수
 
