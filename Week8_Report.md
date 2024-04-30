@@ -24,7 +24,7 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ![스크린샷(49)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0da39e98-ab24-482b-9c3d-55d5fa47af10)
 
-## 웹 페이지 출력 결과
+## 웹 페이지 실행 결과
 
 ![스크린샷(50)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/907a790a-5653-4fcc-a7ed-890bdb2b9603)
 
