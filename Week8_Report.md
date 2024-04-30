@@ -28,6 +28,7 @@ _S, V, G 순서 주의해서 연결하기 !!_
 ## Arduino 코드
 
 ![스크린샷(53)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c7c479a0-54cd-4c46-8b15-98954e4b1c43)
+
 ![스크린샷(54)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/99bfa207-6aa6-40b3-a07d-ff5ef46c9efe)
 
 ## 시리얼 모니터에서 IP 주소 확인
