@@ -24,7 +24,6 @@ _S, V, G 순서 주의해서 연결하기 !!_
 ![스크린샷(51)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/66bfe1c3-27a5-45a7-98bf-29ee1ea4c339)
 
 # ✌DH11 온습도 표시 (웹 서버)
-웹 서버
 
 ## 시리얼 모니터에서 IP 주소 확인
 
@@ -37,8 +36,6 @@ _S, V, G 순서 주의해서 연결하기 !!_
 ## Port
 
 ## Port Forwarding
-
-# ✌외부 접속 웹 서버
 
 ## 유동아이피와 DDNS
 
