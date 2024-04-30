@@ -16,9 +16,8 @@ _S, V, G 순서 주의해서 연결하기 !!_
 
 ## 온습도 센서값 읽는 함수
 
-          float t = dht.readTemperature();
-
-          float h = dht.readHumidity();
+          float temperature = dht.readTemperature();
+          float humidity = dht.readHumidity();
 
 ## 시리얼 모니터에서 IP 주소 확인
 
