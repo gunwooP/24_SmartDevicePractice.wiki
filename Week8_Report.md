@@ -73,3 +73,5 @@ _22번 포트: SSH_
 _> 명령 프롬프트 창에서 ipconfig 입력_
 
 ![스크린샷(58)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cc02d111-3e43-4491-ae0d-bf8431b5558c)
+
+나의 IPv4 주소는 192.168.123.105
