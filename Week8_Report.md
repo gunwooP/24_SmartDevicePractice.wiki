@@ -65,3 +65,9 @@ _23번 포트: TELNET_
 _22번 포트: SSH_
 
 ## ✍Port Forwarding
+
+### IP 확인
+
+![스크린샷(57)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ab617ca8-4896-4108-b0e2-37294066fdab)
+
+
