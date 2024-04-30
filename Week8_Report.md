@@ -1,5 +1,8 @@
 # ☝DH11 온습도 제어하기
 
+## 준비물: ESP32, ESP32 확장 실드, DH11 센서 모듈
+
+
 ## Port
 
 ## Port Forwarding
