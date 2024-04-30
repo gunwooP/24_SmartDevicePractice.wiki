@@ -70,4 +70,5 @@ _22번 포트: SSH_
 
 ![스크린샷(57)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ab617ca8-4896-4108-b0e2-37294066fdab)
 
+_> 명령 프롬프트 창에서 ipconfig 입력_
 
