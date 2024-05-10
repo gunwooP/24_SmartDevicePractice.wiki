@@ -2,6 +2,7 @@
 **Message Queuing Telemetry Transport**
 
 ## 🅰 초음파 센서 거리 측정
+_음파 파동을 사용하여 거리를 측정하는 초음파 센서를 ESP32에 연결해 거리를 측정해 보겠습니다._
 
 1. ### 준비물
 
