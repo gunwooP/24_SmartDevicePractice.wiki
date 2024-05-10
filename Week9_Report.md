@@ -19,6 +19,6 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 4. ### 시리얼 모니터 실행 결과 
 
-![스크린샷(63)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/7827319f-ddb8-4592-9364-fc5addab1c19)
+![스크린샷(64)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6d8b26d6-18b2-422e-b198-88a7da6ba277)
 
 ## 🅱 초음파 센서값 Publish
