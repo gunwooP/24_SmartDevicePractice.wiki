@@ -21,4 +21,4 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 ![스크린샷(63)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/7827319f-ddb8-4592-9364-fc5addab1c19)
 
-## 🅱초음파 센서값 Publish
+## 🅱 초음파 센서값 Publish
