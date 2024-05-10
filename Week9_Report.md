@@ -22,3 +22,12 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 ![스크린샷(64)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6d8b26d6-18b2-422e-b198-88a7da6ba277)
 
 ## 🅱 초음파 센서값 Publish
+
+### 라이브러리 설치
+
+### Arduino 코드
+
+### MQTT dashboard 앱 설치
+
+### 실행 결
+
