@@ -15,6 +15,8 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 3. ### Arduino 코드
 
+![스크린샷(61)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73c6a867-2a94-44a1-b747-956c4cef3668)
+
 4. ### 시리얼 모니터 실행 결과 
 
 ## 🅱초음파 센서값 Publish
