@@ -37,7 +37,5 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 3. ### MQTT Dashboard 앱 설치
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/95d3a133-b0c7-46f3-a418-2953c758e59f)
-
 4. ### 실행 결과
 
