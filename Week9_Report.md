@@ -1,6 +1,6 @@
 ## 🅾 MQTT & HTTP
 
-* ### MQTT
+* ### MQTT(Message Queuing Telemetry Transport)
 
 * ### HTTP
 ## 🅰 초음파 센서 거리 측정
