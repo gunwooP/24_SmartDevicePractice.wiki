@@ -13,6 +13,8 @@
 
 _일반적으로 널리 알려진 HTTP, HTTPS, SMTP 등을 통해 XML 기반의 메시지를 컴퓨터 네트워크 상에서 교환하는 프로토콜이다. SOAP은 웹 서비스에서 기본적인 메시지를 전달하는 기반이 된다._
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/97e5b2ac-9cdf-4d0a-b747-e4cc06a363c9)
+
 ## 🅰 초음파 센서 거리 측정
 
 **: 음파 파동을 사용하여 거리를 측정하는 초음파 센서를 ESP32에 연결해 거리를 측정하는 실습**
