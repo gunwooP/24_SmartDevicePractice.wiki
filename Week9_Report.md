@@ -28,7 +28,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 ![스크린샷(65)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/775209a2-5e2d-4be7-9af4-36dce03a2a86)
 
 2. ### Arduino 코드
-   ![스크린샷(68)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c5c51b77-f209-428e-9739-d8637ab4d8d5)
+  ![스크린샷(68)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c5c51b77-f209-428e-9739-d8637ab4d8d5)
 
 ![스크린샷(70)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d1c84fa5-4819-4380-be77-d1592f2a480f)
 
