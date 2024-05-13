@@ -1,8 +1,10 @@
 ## 🅾 MQTT & HTTP
 
-* ### MQTT(Message Queuing Telemetry Transport)
+* ### MQTT
+**: Message Queuing Telemetry Transport**
 
 * ### HTTP
+**: HyperText Transfer Protocol**
 ## 🅰 초음파 센서 거리 측정
 
 **: 음파 파동을 사용하여 거리를 측정하는 초음파 센서를 ESP32에 연결해 거리를 측정하는 실습**
