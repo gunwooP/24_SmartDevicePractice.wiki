@@ -69,6 +69,10 @@ _ESP32, ESP32 확장 실드, 능동 부저_
 
 ![스크린샷(73)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fbc107a9-ea56-4a55-853f-648a9eada3ed)
 
+4. ### 실행 결과
+
+
+
 ## 🅱 능동 부저 Subscriber
 
 1. ### Arduino 코드
