@@ -29,6 +29,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 2. ### Arduino 코드
 
+![스크린샷(68)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c5c51b77-f209-428e-9739-d8637ab4d8d5)
 3. ### MQTT dashboard 앱 설치
 
 4. ### 실행 결과
