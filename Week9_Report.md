@@ -63,17 +63,17 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       while (!client.connected()) { // 클라이언트가 연결되지 않는 한 계속 반복 수행
         Serial.print("MQTT 연결 시도 중...");
         // 랜덤 클라이언트 ID 생성
-        String clientId = "ESP32Client-";
+        String clientId = "ESP32Client-"; // 문자열 clientId 선언 후 초기화
         clientId += String(random(0xffff), HEX);
         Serial.print("클라이언트 ID: ");
         Serial.println(clientId);
         // 연결 시도
         if (client.connect(clientId.c_str())) {
-          Serial.println("연결됨");
+          Serial.println("연결됨"); // 시리얼 모니터에 연결됨 출력 후 줄바꿈
         } else {
-          Serial.print("실패, rc=");
-          Serial.print(client.state());
-          Serial.println(" 5초 후 다시 시도");
+          Serial.print("실패, rc="); // 시리얼 모니터에 실패, rc= 출력
+          Serial.print(client.state()); // 시리얼 모니터에 state() 함수의 값 출력
+          Serial.println("5초 후 다시 시도"); // 시리얼 모니터에 5초 후 다시 시도 출력 후 줄바꿈
           // 5초 대기 후 다시 시도
           delay(5000);
         }
@@ -86,8 +86,8 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       if (now - lastMsgTime > 1000) {  // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
         lastMsgTime = now;
         // 초음파 센서 값을 읽어옵니다.
-        float sensorValue = readUltrasonicSensor();
-        char sensorString[8];
+        float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자가 없는 readUltrasonicSensor 객체를 생성
+        char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
         dtostrf(sensorValue, 1, 2, sensorString);
         client.publish("user1/esp32/ultra", sensorString);
       }
@@ -97,8 +97,8 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
      if (now - lastMsgTime > 1000) { // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
        lastMsgTime = now;
-       float sensorValue = readUltrasonicSensor();
-       char sensorString[8];
+       float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자가 없는 readUltrasonicSensor 객체를 생성
+       char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
        dtostrf(sensorValue, 1, 2, sensorString);
        client.publish("user1/esp32/ultra", sensorString);
      }
