@@ -55,7 +55,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 4. ### 실행 결과
 
-**✅ "초음파센서" 대시 보드 추가**
+✅ _"초음파센서" 대시 보드 추가_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5f64bb41-d8a9-443d-b9cc-abb7a7d4b25e)
 
