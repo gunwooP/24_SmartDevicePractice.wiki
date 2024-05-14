@@ -105,14 +105,14 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/02f53474-d1c7-416d-8be8-d6c4c2b469a6)
 
-✅ "부저" 대시 보드에 스위치 위젯 추가
+✅ _"부저" 대시 보드에 스위치 위젯 추가_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f25f6ca0-be26-4294-97a3-84b67859b9e1)
 
-✅ 스위치 위젯 설정
+✅ _스위치 위젯 설정_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cebc80e8-fd5b-41af-b747-61b590509dd6)
 
-✅ 대시 보드 앱에서 토글 상태 변경
+✅ _대시 보드 앱에서 스위치 상태 변경_
 
 ✅ 토글 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인
