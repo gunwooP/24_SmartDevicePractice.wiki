@@ -51,12 +51,12 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 ![스크린샷(70)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d1c84fa5-4819-4380-be77-d1592f2a480f)
 
-    1.
+    1. //
 
     WiFiClient espClient;
     PubSubClient client(espClient);
 
-    2.
+    2. // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 연결
 
     void reconnect() {
       // 연결이 될 때까지 반복
@@ -80,7 +80,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       }
     }
 
-     3.
+     3. //
 
      long now = millis();
       if (now - lastMsgTime > 1000) {  //1초 간격
@@ -93,7 +93,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       }
     }
 
-    4.
+    4. // 
 
     if (now - lastMsgTime > 1000) {
       lastMsgTime = now;
