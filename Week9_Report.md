@@ -101,7 +101,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
        char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
        dtostrf(sensorValue, 1, 2, sensorString); // 센서 값을 1자리 소수점으로 문자열로 변환합니다
        client.publish("user1/esp32/ultra", sensorString); // MQTT Topic에 센서 값을 발행
-     } // if 중괄
+     } // if 중괄호
 
 _// 6-2 코드에 대한 보충 설명은 위 코드 각 라인에 주석 처리 해놓음 !!_
 
