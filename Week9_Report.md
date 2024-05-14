@@ -103,6 +103,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       client.publish("user1/esp32/ultra", sensorString);
     }
 
+_6-2 코드에 대한 보충 설명은 위 코드에 주석 처리 해놓음_
 
 3. ### MQTT Dashboard 앱 설치
 
