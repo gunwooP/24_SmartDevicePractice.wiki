@@ -51,9 +51,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 3. ### MQTT Dashboard 앱 설치
 
-_플레이 스토어에 어플이 존재하지 않음 !!_
- 
-4. ### 실행 결과 (X)
+4. ### 실행 결과
 
 ## 🅰 능동 부저 제어
 
@@ -83,4 +81,4 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ![스크린샷(75)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6edfc38f-62dd-415f-ab60-bd394aa44abe)
 
-2. ### 실행 결과 (X)
+2. ### 실행 결과
