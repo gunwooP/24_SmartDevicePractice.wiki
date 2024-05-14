@@ -65,7 +65,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 **✅ 텍스트 위젯 설정**
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/12982381-9c0b-44c1-a86d-eacc44ae31c1)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f39c2988-c945-4041-aab5-6790e615be87)
 
 **✅ 초음파 센서 거리 값 변화를 IoT MQTT Panel 앱에서 확인**
 
