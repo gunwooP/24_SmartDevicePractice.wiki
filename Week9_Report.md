@@ -56,9 +56,9 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
     WiFiClient espClient;
     PubSubClient client(espClient);
 
-    2. // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 재연결 시도
+    2. 
 
-    void reconnect() {
+    void reconnect() { // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 재연결 시도
       // 연결이 될 때까지 반복
       while (!client.connected()) {
         Serial.print("MQTT 연결 시도 중...");
@@ -83,7 +83,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
      3. //
 
      long now = millis();
-      if (now - lastMsgTime > 1000) {  //1초 간격
+      if (now - lastMsgTime > 1000) {  // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT 토픽에 발행 (1초 간격)
         lastMsgTime = now;
         // 초음파 센서 값을 읽어옵니다.
         float sensorValue = readUltrasonicSensor();
@@ -103,7 +103,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       client.publish("user1/esp32/ultra", sensorString);
     }
 
-_// 6-2 코드에 대한 보충 설명은 위 코드 각 라인에 주석 처리 해놓음!!_
+_// 6-2 코드에 대한 보충 설명은 위 코드 각 라인에 주석 처리 해놓음 !!_
 
 3. ### MQTT Dashboard 앱 설치
 
