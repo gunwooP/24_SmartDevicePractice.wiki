@@ -51,6 +51,56 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 ![스크린샷(70)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d1c84fa5-4819-4380-be77-d1592f2a480f)
 
+   WiFiClient espClient;
+   PubSubClient client(espClient);
+
+2. 
+void reconnect() {
+  // 연결이 될 때까지 반복
+  while (!client.connected()) {
+    Serial.print("MQTT 연결 시도 중...");
+    // 랜덤 클라이언트 ID 생성
+    String clientId = "ESP32Client-";
+    clientId += String(random(0xffff), HEX);
+    Serial.print("클라이언트 ID: ");
+    Serial.println(clientId);
+    // 연결 시도
+    if (client.connect(clientId.c_str())) {
+      Serial.println("연결됨");
+    } else {
+      Serial.print("실패, rc=");
+      Serial.print(client.state());
+      Serial.println(" 5초 후 다시 시도");
+      // 5초 대기 후 다시 시도
+      delay(5000);
+    }
+  }
+}
+
+3. 
+
+ long now = millis();
+  if (now - lastMsgTime > 1000) {  //1초 간격
+    lastMsgTime = now;
+    // 초음파 센서 값을 읽어옵니다.
+    float sensorValue = readUltrasonicSensor();
+    char sensorString[8];
+    dtostrf(sensorValue, 1, 2, sensorString);
+    client.publish("user1/esp32/ultra", sensorString);
+  }
+}
+
+4.
+
+if (now - lastMsgTime > 1000) {
+  lastMsgTime = now;
+  float sensorValue = readUltrasonicSensor();
+  char sensorString[8];
+  dtostrf(sensorValue, 1, 2, sensorString);
+  client.publish("user1/esp32/ultra", sensorString);
+}
+
+
 3. ### MQTT Dashboard 앱 설치
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/089bbdb9-33d9-48f5-a265-b02a8f62cbd5)
