@@ -54,8 +54,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       WiFiClient espClient;
       PubSubClient client(espClient);
 
-2. 
-void reconnect() {
+    void reconnect() {
   // 연결이 될 때까지 반복
   while (!client.connected()) {
     Serial.print("MQTT 연결 시도 중...");
@@ -77,7 +76,8 @@ void reconnect() {
   }
 }
 
-3. 
+     
+3
 
  long now = millis();
   if (now - lastMsgTime > 1000) {  //1초 간격
