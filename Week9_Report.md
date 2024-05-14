@@ -1,9 +1,7 @@
 ## 🅾 CoAP
 **: Constrained Application Protocol**
 
-_일반적으로 널리 알려진 HTTP, HTTPS, SMTP 등을 통해 XML 기반의 메시지를 컴퓨터 네트워크 상에서 교환하는 프로토콜이다. SOAP은 웹 서비스에서 기본적인 메시지를 전달하는 기반이 된다._
-
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/513bbbaa-7dc9-4fde-beba-717f8716f8a1)
+_제약이 있는 장치들을 위한 특수한 인터넷 애플리케이션 프로토콜로서 RFC 7252에 정의되었다._
 
 ## 🅾 MQTT & HTTP
 
