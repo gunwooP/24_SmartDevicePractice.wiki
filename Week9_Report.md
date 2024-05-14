@@ -100,3 +100,13 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 ![스크린샷(75)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6edfc38f-62dd-415f-ab60-bd394aa44abe)
 
 2. ### 실행 결과
+
+✅ "부저" 대시 보드 생성
+
+✅ "부저" 대시 보드에 토글 위젯 추가
+
+✅ 토글 위젯 설정
+
+✅ 대시 보드 앱에서 토글 상태 변경
+
+✅ 토글 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인
