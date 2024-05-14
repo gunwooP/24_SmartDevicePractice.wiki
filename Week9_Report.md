@@ -91,7 +91,6 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
         dtostrf(sensorValue, 1, 2, sensorString); // 센서 값을 1자리 소수점으로 문자열로 변환합니다
         client.publish("user1/esp32/ultra", sensorString); // MQTT Topic에 센서 값을 발행
       } // if 중괄호
-    }
 
      4.
 
