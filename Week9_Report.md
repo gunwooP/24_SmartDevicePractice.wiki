@@ -54,27 +54,29 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       WiFiClient espClient;
       PubSubClient client(espClient);
 
+    
+
     void reconnect() {
-  // 연결이 될 때까지 반복
-  while (!client.connected()) {
-    Serial.print("MQTT 연결 시도 중...");
-    // 랜덤 클라이언트 ID 생성
-    String clientId = "ESP32Client-";
-    clientId += String(random(0xffff), HEX);
-    Serial.print("클라이언트 ID: ");
-    Serial.println(clientId);
-    // 연결 시도
-    if (client.connect(clientId.c_str())) {
-      Serial.println("연결됨");
-    } else {
-      Serial.print("실패, rc=");
-      Serial.print(client.state());
-      Serial.println(" 5초 후 다시 시도");
-      // 5초 대기 후 다시 시도
-      delay(5000);
+      // 연결이 될 때까지 반복
+      while (!client.connected()) {
+        Serial.print("MQTT 연결 시도 중...");
+        // 랜덤 클라이언트 ID 생성
+        String clientId = "ESP32Client-";
+        clientId += String(random(0xffff), HEX);
+        Serial.print("클라이언트 ID: ");
+        Serial.println(clientId);
+        // 연결 시도
+        if (client.connect(clientId.c_str())) {
+          Serial.println("연결됨");
+        } else {
+          Serial.print("실패, rc=");
+          Serial.print(client.state());
+          Serial.println(" 5초 후 다시 시도");
+          // 5초 대기 후 다시 시도
+          delay(5000);
+        }
+      }
     }
-  }
-}
 
      
 3
