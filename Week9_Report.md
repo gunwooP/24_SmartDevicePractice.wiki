@@ -117,4 +117,6 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/874a39fb-c881-4478-afec-965aae05944b)
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0118af24-ef0c-4f0b-b611-4ea5344f172f)
+
 ✅ 토글 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인
