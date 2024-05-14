@@ -51,7 +51,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 ![스크린샷(70)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d1c84fa5-4819-4380-be77-d1592f2a480f)
 
-    1. //
+    1. 
 
     WiFiClient espClient;
     PubSubClient client(espClient);
@@ -80,7 +80,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
       }
     }
 
-     3. //
+     3. 
 
      long now = millis();
       if (now - lastMsgTime > 1000) {  // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
