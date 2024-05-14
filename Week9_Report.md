@@ -65,6 +65,8 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
 **✅ 텍스트 위젯 설정**
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d68c97e9-6d8e-4fe1-b41a-b207695ee6bd)
+
 **위젯 크기 및 위치 설정**
 
 **커넥션 정보 확인**
