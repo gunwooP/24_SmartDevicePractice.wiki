@@ -101,7 +101,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 2. ### 실행 결과
 
-✅ "부저" 대시 보드 생성
+✅ _"부저" 대시 보드 생성_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/02f53474-d1c7-416d-8be8-d6c4c2b469a6)
 
