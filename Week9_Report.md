@@ -120,3 +120,5 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0118af24-ef0c-4f0b-b611-4ea5344f172f)
 
 ✅ _스위치 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인_
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d492130f-34d3-432f-a651-fb3fa4f0aed8)
