@@ -53,44 +53,44 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
     1. 
 
-    WiFiClient espClient;
-    PubSubClient client(espClient);
+    WiFiClient espClient; // espClient 선언
+    PubSubClient client(espClient); // client 함수에 espClient 인자 존재
 
     2. 
 
     void reconnect() { // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 재연결 시도
       // 연결이 될 때까지 반복
       while (!client.connected()) { // 클라이언트가 연결되지 않는 한 계속 반복 수행
-        Serial.print("MQTT 연결 시도 중...");
+        Serial.print("MQTT 연결 시도 중..."); // 시리얼 모니터에 MQTT 연결 시도 중... 출력
         // 랜덤 클라이언트 ID 생성
         String clientId = "ESP32Client-"; // 문자열 clientId 선언 후 초기화
         clientId += String(random(0xffff), HEX); // 랜덤 16진수 값을 clientId에 더한다 (a += b -> a = a + b)
         Serial.print("클라이언트 ID: "); // 시리얼 모니터에 클라이언트 ID: 를 그대로 출력
         Serial.println(clientId); // clientId를 문자열로 출력한 뒤 줄바꿈
         // 연결 시도
-        if (client.connect(clientId.c_str())) {
+        if (client.connect(clientId.c_str())) { // MQTT Broker에 연결 시도
           Serial.println("연결됨"); // 시리얼 모니터에 연결됨 출력 후 줄바꿈
-        } else {
+        } else { // 연결이 실패할 경우 5초 후에 다시 시도
           Serial.print("실패, rc="); // 시리얼 모니터에 실패, rc= 출력
           Serial.print(client.state()); // 시리얼 모니터에 state() 함수의 값 출력
           Serial.println("5초 후 다시 시도"); // 시리얼 모니터에 5초 후 다시 시도 출력 후 줄바꿈
           // 5초 대기 후 다시 시도
-          delay(5000);
-        }
-      }
-    }
+          delay(5000); // delay 함수에 5000 인자 값
+        } // else 중괄호
+      } // if 중괄호
+    } // while 중괄호
 
      3. 
 
-     long now = millis();
+     long now = millis(); // long 타입의 현재 시간을 밀리 단위로 가져온다
       if (now - lastMsgTime > 1000) {  // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
         lastMsgTime = now; // 마지막 메시지 시간을 현재 시간으로 업데이트 (대입)
         // 초음파 센서 값을 읽어옵니다.
         float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자 없는 readUltrasonicSensor 객체를 생성
         char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
-        dtostrf(sensorValue, 1, 2, sensorString);
-        client.publish("user1/esp32/ultra", sensorString);
-      }
+        dtostrf(sensorValue, 1, 2, sensorString); // 센서 값을 1자리 소수점으로 문자열로 변환합니다
+        client.publish("user1/esp32/ultra", sensorString); // MQTT Topic에 센서 값을 발행
+      } // if 중괄호
     }
 
      4.
@@ -99,9 +99,9 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
        lastMsgTime = now; // 마지막 메시지 시간을 현재 시간으로 업데이트 (대입)
        float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자 없는 readUltrasonicSensor 객체를 생성
        char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
-       dtostrf(sensorValue, 1, 2, sensorString);
-       client.publish("user1/esp32/ultra", sensorString);
-     }
+       dtostrf(sensorValue, 1, 2, sensorString); // 센서 값을 1자리 소수점으로 문자열로 변환합니다
+       client.publish("user1/esp32/ultra", sensorString); // MQTT Topic에 센서 값을 발행
+     } // if 중괄
 
 _// 6-2 코드에 대한 보충 설명은 위 코드 각 라인에 주석 처리 해놓음 !!_
 
