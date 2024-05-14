@@ -111,6 +111,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ✅ 스위치 위젯 설정
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cebc80e8-fd5b-41af-b747-61b590509dd6)
+
 ✅ 대시 보드 앱에서 토글 상태 변경
 
 ✅ 토글 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인
