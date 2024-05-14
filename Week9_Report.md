@@ -84,7 +84,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
      long now = millis();
       if (now - lastMsgTime > 1000) {  // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
-        lastMsgTime = now;
+        lastMsgTime = now; // 마지막 메시지 시간을 현재 시간으로 업데이트 (대입)
         // 초음파 센서 값을 읽어옵니다.
         float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자 없는 readUltrasonicSensor 객체를 생성
         char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
@@ -96,7 +96,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
      4.
 
      if (now - lastMsgTime > 1000) { // 1초가 초과했을 때 초음파 센서 값을 읽어 MQTT Topic에 발행 (1초 간격)
-       lastMsgTime = now;
+       lastMsgTime = now; // 마지막 메시지 시간을 현재 시간으로 업데이트 (대입)
        float sensorValue = readUltrasonicSensor(); // 실수형 sensorValue가 인자 없는 readUltrasonicSensor 객체를 생성
        char sensorString[8]; // 8개의 요소를 갖는 문자형 배열 선언
        dtostrf(sensorValue, 1, 2, sensorString);
