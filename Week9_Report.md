@@ -60,7 +60,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
 
     void reconnect() { // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 재연결 시도
       // 연결이 될 때까지 반복
-      while (!client.connected()) {
+      while (!client.connected()) { // 클라이언트가 연결되지 않는 한 계속 반복 수행
         Serial.print("MQTT 연결 시도 중...");
         // 랜덤 클라이언트 ID 생성
         String clientId = "ESP32Client-";
