@@ -56,7 +56,7 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
     WiFiClient espClient;
     PubSubClient client(espClient);
 
-    2. // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 연결
+    2. // 반환값 없는 reconnect() 함수를 호출하여 MQTT Broker에 연결 시도
 
     void reconnect() {
       // 연결이 될 때까지 반복
