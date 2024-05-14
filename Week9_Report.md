@@ -3,6 +3,8 @@
 
 _제약이 있는 장치들을 위한 특수한 인터넷 애플리케이션 프로토콜로서 RFC 7252에 정의되었다._
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ceda2f04-19a3-444f-9cf8-70fe765c6267)
+
 ## 🅾 MQTT & HTTP
 
 * ### MQTT
