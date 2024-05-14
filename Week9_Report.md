@@ -64,9 +64,9 @@ _ESP32, ESP32 확장 실드, 초음파 센서_
         Serial.print("MQTT 연결 시도 중...");
         // 랜덤 클라이언트 ID 생성
         String clientId = "ESP32Client-"; // 문자열 clientId 선언 후 초기화
-        clientId += String(random(0xffff), HEX);
-        Serial.print("클라이언트 ID: ");
-        Serial.println(clientId);
+        clientId += String(random(0xffff), HEX); // 랜덤 16진수 값을 clientId에 더한다 (a += b -> a = a + b)
+        Serial.print("클라이언트 ID: "); // 시리얼 모니터에 클라이언트 ID: 를 그대로 출력
+        Serial.println(clientId); // clientId를 문자열로 출력한 뒤 줄바꿈
         // 연결 시도
         if (client.connect(clientId.c_str())) {
           Serial.println("연결됨"); // 시리얼 모니터에 연결됨 출력 후 줄바꿈
