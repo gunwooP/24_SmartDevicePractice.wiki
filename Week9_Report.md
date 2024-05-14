@@ -115,4 +115,6 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ✅ _대시 보드 앱에서 스위치 상태 변경_
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/874a39fb-c881-4478-afec-965aae05944b)
+
 ✅ 토글 상태 변경에 따라 메세지 전송 되며, 부저 소리 확인
