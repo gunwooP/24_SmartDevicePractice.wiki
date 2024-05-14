@@ -107,6 +107,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/edd84f74-623f-
 
 ✅ "부저" 대시 보드에 스위치 위젯 추가
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f25f6ca0-be26-4294-97a3-84b67859b9e1)
+
 ✅ 토글 위젯 설정
 
 ✅ 대시 보드 앱에서 토글 상태 변경
