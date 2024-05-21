@@ -30,7 +30,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0367d9c3-a725-494a-85bf-544b095685e3)
 
-## 3.
+## 3. 위치 설정 && 테스트 모드
 
 
 # Firebase 인증 등록
