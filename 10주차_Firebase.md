@@ -14,6 +14,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/85596ef3-d8a0-44e9-8eaa-a5477698eea5)
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b19c6b34-71b6-49e4-82be-dff1c57f5363)
 
 
 # Realtime Database 설정
