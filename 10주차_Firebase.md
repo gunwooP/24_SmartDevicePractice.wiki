@@ -34,6 +34,6 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/12f37c4a-e370-4f7c-bf11-eeb62571ad01)
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/689b4879-8a7c-404d-a6b0-d51bbef788f9)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ced528d5-6b7f-4e29-be48-861df5722142)
 
 # Firebase 인증 등록
