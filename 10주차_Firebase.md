@@ -70,4 +70,4 @@
 
 # 라이브러리 설치
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3810e1db-bd9b-4a32-b85d-02a5642bb732)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a642d1db-b068-4bcc-b41d-e5d9b2067d75)
