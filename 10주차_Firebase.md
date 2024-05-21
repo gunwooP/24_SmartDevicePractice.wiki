@@ -3,3 +3,5 @@
 # Firebase 프로젝트 만들기
 
 # Realtime Database 설정
+
+# Firebase 인증 등록
