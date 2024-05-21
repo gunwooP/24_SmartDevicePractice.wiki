@@ -37,4 +37,6 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ced528d5-6b7f-4e29-be48-861df5722142)
 
 ## 4. URL 복사 및 DB 규칙 설정
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f927e193-298b-4fe2-8fa5-df7481eaa27d)
 # Firebase 인증 등록
