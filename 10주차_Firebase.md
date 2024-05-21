@@ -93,3 +93,5 @@ _% Firebase의 ledState값에 따라 ESP32의 내장 LED가 켜지거나 꺼짐�
 _ESP32, ESP32 확장 실드, 빛 감지 센서_
 
 ## 회로 연결
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4da2fcd0-e69d-416d-9631-d711eea76252)
