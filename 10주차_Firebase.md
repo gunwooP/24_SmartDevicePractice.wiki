@@ -43,3 +43,5 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0368a8e2-9811-4774-819f-b58837892e32)
 
 # Firebase 인증 등록
+
+## 빌드 > Authentication
