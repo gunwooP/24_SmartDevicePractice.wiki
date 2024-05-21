@@ -4,7 +4,7 @@
 
 ## 구글 계정 로그인
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/db46989c-92ed-4d7a-98f3-c34f419b8f47)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/17f8356a-e2eb-49a8-b38b-9fb73a9687a4)
 
 
 
