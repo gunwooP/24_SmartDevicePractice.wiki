@@ -10,7 +10,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6c8669f7-ce46-48d1-aa9b-ef3eccc2320a)
 
-## 3. 
+## 3. 프로젝트 이름 입력 후 계속 진행
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/85596ef3-d8a0-44e9-8eaa-a5477698eea5)
 
