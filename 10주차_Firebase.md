@@ -96,4 +96,7 @@ _ESP32, ESP32 확장 실드, 빛 감지 센서_
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4da2fcd0-e69d-416d-9631-d711eea76252)
 
+## Arduino 코드
+
+
 # 빛 센서값 데이터 로깅
