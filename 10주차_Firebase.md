@@ -73,3 +73,5 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a642d1db-b068-4bcc-b41d-e5d9b2067d75)
 
 _% 가장 최신 버전에서 에러가 발생하여서 4.3.10 버전으로 다운로드해야 함 %_
+
+# 프로젝트 코드
