@@ -115,7 +115,9 @@ _ESP32, ESP32 확장 실드, 빛 감지 센서_
 
 ## 시리얼 모니터 실행 결과
 
-https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9128702e-bb3c-4a6e-be9d-a1cd3681bce1
+
+
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fea28356-eb86-4240-a296-92813f451952
 
 
 
