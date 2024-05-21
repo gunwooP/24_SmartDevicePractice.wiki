@@ -64,7 +64,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/43a95bea-7bfd-4687-abbf-e5f282fb6f7e)
 
-## 2. 
+## 2. WEB API KEY 확인 및 복사
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6b1b232c-3918-4fb9-858a-629f850e29f6)
 
