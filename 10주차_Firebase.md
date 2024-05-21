@@ -49,3 +49,5 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/67da8ad1-69c8-429c-b82b-55b4f9370b75)
 
 ## 2. 시작하기 클릭
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d8c94264-8b2f-4496-b75c-536419234481)
