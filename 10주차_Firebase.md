@@ -6,7 +6,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/17f8356a-e2eb-49a8-b38b-9fb73a9687a4)
 
-## 2. 프로젝트 만들기 클릭
+## 2. 프로젝트 만들기 선택
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6c8669f7-ce46-48d1-aa9b-ef3eccc2320a)
 
