@@ -79,3 +79,5 @@ _% 가장 최신 버전에서 에러가 발생하여서 4.3.10 버전으로 다�
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/12c257b7-2b23-41f0-991c-5984981262ba)
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/eb0030e1-7ce6-425c-a4cf-46290a2735bb)
+
+# 실행 결과
