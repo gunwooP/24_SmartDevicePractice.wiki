@@ -68,3 +68,4 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6b1b232c-3918-4fb9-858a-629f850e29f6)
 
+# 라이브러리 설치
