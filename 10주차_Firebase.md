@@ -83,3 +83,5 @@ _% 가장 최신 버전에서 에러가 발생하여서 4.3.10 버전으로 다�
 # 실행 결과
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/c166babb-7bc2-49f7-860d-19163b55c81d)
+
+# 빛 감지 센서값 읽기 
