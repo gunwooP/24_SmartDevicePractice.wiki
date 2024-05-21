@@ -2,4 +2,4 @@
 
 # Firebase 프로젝트 만들기
 
-# Realtime Database 설
+# Realtime Database 설정
