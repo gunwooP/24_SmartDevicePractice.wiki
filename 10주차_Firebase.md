@@ -16,7 +16,10 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2a633357-3bb8-49b9-8f32-9db63b2bda0b)
 
-## 4. Firebase 프로젝트 준비 완료
+## 4. Firebase 프로젝트 생성 완료
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b30193f3-b070-4257-9bcb-2c75a5a1fde2)
+
 # Realtime Database 설정
 
 # Firebase 인증 등록
