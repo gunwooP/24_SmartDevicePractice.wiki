@@ -71,3 +71,5 @@
 # 라이브러리 설치
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a642d1db-b068-4bcc-b41d-e5d9b2067d75)
+
+_가장 최신 버전에서 에러 발생합니다. 예제와 동일한 4.3.10 버전으로 다운로드해 주시기 바랍니다._
