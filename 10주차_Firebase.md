@@ -44,8 +44,8 @@
 
 # Firebase 인증 등록
 
-## 빌드 > Authentication
+## 1. 빌드 > Authentication
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/67da8ad1-69c8-429c-b82b-55b4f9370b75)
 
-## 시작하기 클릭
+## 2. 시작하기 클릭
