@@ -58,4 +58,5 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a7a58cb4-3cd9-4298-bb61-ea40fe7443b7)
 
-# WEB API KEY 받
+# WEB API KEY 받기
+
