@@ -2,7 +2,7 @@
 
 # Firebase 프로젝트 만들기
 
-1. 구글 로그인
+## 구글 로그인
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/db46989c-92ed-4d7a-98f3-c34f419b8f47)
 
