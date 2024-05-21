@@ -51,3 +51,5 @@
 ## 2. 시작하기 클릭
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d8c94264-8b2f-4496-b75c-536419234481)
+
+## 3. 익명 방식 선택 및 사용 설정 ON
