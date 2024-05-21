@@ -60,3 +60,7 @@
 
 # WEB API KEY 받기
 
+## 1. 프로젝트 설정
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/43a95bea-7bfd-4687-abbf-e5f282fb6f7e)
+
