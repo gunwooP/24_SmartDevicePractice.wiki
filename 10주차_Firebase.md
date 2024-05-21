@@ -26,7 +26,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/195042d9-8a1a-432e-a6c4-b0b4e2f27276)
 
-## 2.
+## 2. 데이터베이스 만들기 클릭
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0367d9c3-a725-494a-85bf-544b095685e3)
 
