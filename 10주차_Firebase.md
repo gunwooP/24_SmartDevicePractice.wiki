@@ -115,6 +115,9 @@ _ESP32, ESP32 확장 실드, 빛 감지 센서_
 
 ## 시리얼 모니터 실행 결과
 
+https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9128702e-bb3c-4a6e-be9d-a1cd3681bce1
+
+
 
 # 빛 센서값 데이터 로깅
 # Firebase의 데이터 활용
