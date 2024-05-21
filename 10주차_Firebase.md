@@ -98,7 +98,7 @@ _ESP32, ESP32 확장 실드, 빛 감지 센서_
 
 ## Arduino 코드
 
-   int sensorPin = 34;
+    int sensorPin = 34;
 int value = 0;
 
 void setup() {
