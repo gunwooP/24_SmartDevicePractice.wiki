@@ -6,6 +6,8 @@
 
     **: ESP32, ESP32 확장 실드, DH11 온습도 센서, LED 모듈**
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5339ee94-2753-4fa8-b9f8-67d0512321b2)
+
 
 * ## 아두이노 클라우드 설정
 
