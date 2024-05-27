@@ -18,7 +18,7 @@
 
 * ## 아두이노 클라우드 설정
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9d546383-c5d8-438e-98fb-8c4924a183f6)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9d546383-c5d8-438e-98fb-8c4924a183f6)
 
 * ## 장치 설정
 
