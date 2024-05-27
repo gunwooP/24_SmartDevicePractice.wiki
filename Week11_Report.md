@@ -34,6 +34,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fecad0dc-b5c3-4f27-a975-53ede641e0b7)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9d9a2375-1f5b-42c9-baa3-79c2b9f117a7)
+
 * ## 장치 설정
 
 * ## 네트워크 설정
