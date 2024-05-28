@@ -42,7 +42,6 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/676b4282-52b9-4079-9063-4242eb752cad)
 
-    
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dd9858f2-e8c2-44a6-9952-8d1033c0c5b2)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4ea77bf9-bddf-4ff3-a571-06335f6a8fa3)
@@ -60,6 +59,8 @@
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dd7882fb-19f1-4f6d-910a-a585b9933b1e)
 
 * ## 보드 프로그래밍
+
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8587bbe7-0f0c-43c6-aced-6ed01dd37d01)
 
 * ## 프로젝트 코드
 
