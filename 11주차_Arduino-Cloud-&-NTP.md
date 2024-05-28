@@ -207,6 +207,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 프로젝트 코드 1
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e16ecad9-a543-4917-924e-bc4a7cb89025)
+
 * ## 실행 결과 1
 
 * ## OLED 디스플레이 2
