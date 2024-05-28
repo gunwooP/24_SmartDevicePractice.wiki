@@ -185,7 +185,7 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3fe7387d-46b5-45a3-882f-9577ab8147db)
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0a85cd34-3c35-40ea-8b8c-afbfac38e856)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3a749ec5-7a54-4de6-977c-a007ceecbbac)
 
 * ## 실행 결과
 
