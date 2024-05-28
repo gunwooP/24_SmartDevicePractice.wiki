@@ -375,6 +375,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 실행 결과 2
 
+![Ch9-2](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/972c7cfb-4cc5-4741-a167-62116c6a0ee8)
+
 
 
 
