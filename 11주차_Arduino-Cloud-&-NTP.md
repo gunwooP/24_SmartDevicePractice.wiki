@@ -207,6 +207,9 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 프로젝트 코드 1
 
+    
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fc7cd098-a51d-41e4-a0c5-43a297c5f85f)
+
       #include <Adafruit_GFX.h>
       #include <Adafruit_SSD1306.h>
 
