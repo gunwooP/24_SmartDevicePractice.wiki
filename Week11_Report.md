@@ -175,6 +175,9 @@
 
 * ## 위젯 추가
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/866bf293-7254-4af2-9667-c1a2493fa21b)
+
+
 * ## 실행 결과
 
 # Ch9.NTP 서버 활용🦁
