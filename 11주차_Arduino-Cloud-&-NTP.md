@@ -173,7 +173,7 @@
 
 * ## 위젯 추가
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/866bf293-7254-4af2-9667-c1a2493fa21b)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2f089902-076e-4b3c-b960-7f05ab2ffc52)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/1f0aef2f-a99c-40fa-84e8-9ba1ea4d1849)
     
