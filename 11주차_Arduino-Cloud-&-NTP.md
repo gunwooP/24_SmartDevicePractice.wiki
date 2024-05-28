@@ -195,6 +195,10 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## OLED 디스플레이 1
 
+    ### 준비물
+
+    **: ESP32, ESP32 확장 실드, OLED 디스플레이**
+
 * ## 프로젝트 코드 1
 
 * ## 실행 결과 1
