@@ -253,7 +253,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 실행 결과 1
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/10d217c0-a5bd-4f82-b652-44dc4287af2c)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8a31c0d1-3749-492e-8a0c-735d83a68040)
 
 * ## 프로젝트 코드 2
 
