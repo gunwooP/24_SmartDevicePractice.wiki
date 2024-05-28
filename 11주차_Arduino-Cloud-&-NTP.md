@@ -253,7 +253,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 실행 결과 1
 
-![Ch9-1](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e0b5f06c-aef7-498f-96fb-a566c1e401ef)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/83a766d4-74d7-4803-ba49-c8bc35e0198d)
 
 * ## OLED 디스플레이 2
 
