@@ -183,6 +183,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5b46d21b-57dc-4cc9-be21-78307b86c36c)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3fe7387d-46b5-45a3-882f-9577ab8147db)
+
 * ## 실행 결과
 
 # Ch9.NTP 서버 활용🦁
