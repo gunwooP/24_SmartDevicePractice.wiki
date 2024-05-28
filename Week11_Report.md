@@ -60,7 +60,7 @@
 
 * ## 보드 프로그래밍
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8587bbe7-0f0c-43c6-aced-6ed01dd37d01)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/216c023f-8491-47c0-a140-dff7122bdccd)
 
 * ## 프로젝트 코드
 
