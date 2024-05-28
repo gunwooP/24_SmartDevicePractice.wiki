@@ -199,6 +199,11 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
     **: ESP32, ESP32 확장 실드, OLED 디스플레이**
 
+    ### 회로 연결
+
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dcb789ad- 
+    e394-4794-8508-f5e3209e6bf0)
+
 * ## 프로젝트 코드 1
 
 * ## 실행 결과 1
