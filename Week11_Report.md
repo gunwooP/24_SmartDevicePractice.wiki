@@ -151,6 +151,8 @@
         }
       }
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/f97c53a8-8780-4a04-87c4-06c6ec30126e)
+
 * ## 스케치 업로드
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/16d7f96c-1ee9-4c50-bff5-cbe449662f8e)
