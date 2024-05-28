@@ -79,6 +79,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0a540cde-66e1-4c97-afd1-b7343e849c23)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e2db0588-e8c2-457d-a183-04eb1b3451b8)
+
 * ## 대시 보드 설정
 
 * ## 위젯 추가
