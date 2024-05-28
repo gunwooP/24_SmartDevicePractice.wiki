@@ -193,7 +193,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 # Ch9.NTP 서버 활용🦁
 
-* ## OLED 디스플레이 1
+* ## OLED 디스플레이
 
     ### 준비물
 
@@ -254,8 +254,6 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 * ## 실행 결과 1
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/10d217c0-a5bd-4f82-b652-44dc4287af2c)
-
-* ## OLED 디스플레이 2
 
 * ## 프로젝트 코드 2
 
