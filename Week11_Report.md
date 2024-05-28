@@ -171,6 +171,8 @@
 
 * ## 대시 보드 설정
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/17a99a93-c5c3-44f3-8a0b-e741d4fdeded)
+
 * ## 위젯 추가
 
 * ## 실행 결과
