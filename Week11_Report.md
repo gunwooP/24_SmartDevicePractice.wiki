@@ -62,6 +62,11 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/216c023f-8491-47c0-a140-dff7122bdccd)
 
+* ## 프로젝트 코드
+
+    
+* ## 스케치 업로드
+
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/16d7f96c-1ee9-4c50-bff5-cbe449662f8e)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0dd48171-259e-4762-86ae-c6e18f401baa)
@@ -73,11 +78,6 @@
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a061a6f2-f862-46c0-8a77-a12a7cc1959e)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0a540cde-66e1-4c97-afd1-b7343e849c23)
-
-* ## 프로젝트 코드
-
-    
-* ## 스케치 업로드
 
 * ## 대시 보드 설정
 
