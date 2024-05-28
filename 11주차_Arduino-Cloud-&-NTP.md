@@ -257,7 +257,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## 프로젝트 코드 2
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/47bd2682-d53c-4e6a-af3a-1363d4b500a9)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2de1beff-95a6-4891-9a6d-138f874115ee)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/71004539-50f4-44ea-84db-014a8cc031d8)
 
