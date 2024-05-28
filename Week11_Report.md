@@ -55,6 +55,8 @@
 
 * ## 네트워크 설정
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4cd16c5d-6617-4766-9adc-15052db73d2a)
+
 * ## 보드 프로그래밍
 
 * ## 프로젝트 코드
