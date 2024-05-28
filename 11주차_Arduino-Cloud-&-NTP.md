@@ -195,13 +195,15 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
 * ## OLED 디스플레이 1
 
+* ## 프로젝트 코드 1
+
 * ## 실행 결과 1
 
 * ## OLED 디스플레이 2
 
-* ## 프로젝트 코드
+* ## 프로젝트 코드 2
 
-* ## 실행 결과
+* ## 실행 결과 2
 
 
 
