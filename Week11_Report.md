@@ -66,7 +66,7 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0dd48171-259e-4762-86ae-c6e18f401baa)
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/171ba985-8eee-4c86-9929-b0fbc2883511)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d0e89778-e2fd-4b9c-b956-fcfa594a7fb1)
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/677cc8b7-d227-4bee-8cbe-721485d572b1)
 
