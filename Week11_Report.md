@@ -47,6 +47,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4ea77bf9-bddf-4ff3-a571-06335f6a8fa3)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2cf9b273-365e-4235-b34e-78d1e2f8f7cc)
+
 * ## 네트워크 설정
 
 * ## 보드 프로그래밍
