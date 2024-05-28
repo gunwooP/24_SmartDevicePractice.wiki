@@ -259,7 +259,6 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/47bd2682-d53c-4e6a-af3a-1363d4b500a9)
 
-    
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/76772dcb-a24d-4292-8418-99762cb018e8)
 
       #include <WiFi.h>  // WiFi 통신을 위한 라이브러리
