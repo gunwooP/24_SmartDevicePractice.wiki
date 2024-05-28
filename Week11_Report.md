@@ -57,6 +57,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4cd16c5d-6617-4766-9adc-15052db73d2a)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dd7882fb-19f1-4f6d-910a-a585b9933b1e)
+
 * ## 보드 프로그래밍
 
 * ## 프로젝트 코드
