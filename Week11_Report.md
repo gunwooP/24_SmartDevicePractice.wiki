@@ -66,6 +66,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/0dd48171-259e-4762-86ae-c6e18f401baa)
 
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/171ba985-8eee-4c86-9929-b0fbc2883511)
+
 * ## 프로젝트 코드
 
     
