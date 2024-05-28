@@ -269,8 +269,8 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
       // SSD1306 디스플레이 객체 초기화
       Adafruit_SSD1306 display = Adafruit_SSD1306(128, 32, &Wire, -1);
 
-      const char* ssid = "Your_SSID";          // 사용하는 WiFi 네트워크 이름(SSID)을 입력
-      const char* password = "Your_Password";  // 사용하는 WiFi 네트워크 비밀번호를 입력
+      const char* ssid = "AndroidHotspot8301";          // 사용하는 WiFi 네트워크 이름(SSID)을 입력
+      const char* password = "********";  // 사용하는 WiFi 네트워크 비밀번호를 입력
 
       int GMTOffset = 60 * 60 * 9;  // 시간 오프셋 설정, 한국은 UTC/GMT +9
       int daylightOffset = 0;       // 국가에서 서머타임을 사용하는 경우 오프셋 값을 설정
