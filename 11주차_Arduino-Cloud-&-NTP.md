@@ -201,8 +201,7 @@ https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/73f5c0b2-7577-
 
     ### 회로 연결
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dcb789ad- 
-    e394-4794-8508-f5e3209e6bf0)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e8443245-2fa7-4e00-8dce-a8641985e3b9)
 
 * ## 프로젝트 코드 1
 
