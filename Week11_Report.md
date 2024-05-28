@@ -36,7 +36,8 @@
 
     ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/9d9a2375-1f5b-42c9-baa3-79c2b9f117a7)
 
-    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a230a64a-2963-4a0a-a024-085fdf97ab30)
+    ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b9805b8f-b2f5-4e32-8d33-767f6ac4dc73)
+
 
 * ## 장치 설정
 
