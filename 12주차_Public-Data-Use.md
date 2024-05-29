@@ -20,8 +20,6 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fe19d2e7-4309-4cee-8546-88bad7d2ec5e)
 
-  **-- 활용 목적 입력**
-
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2e0adb53-7188-4966-9556-fd1424b37b31)
 
 
