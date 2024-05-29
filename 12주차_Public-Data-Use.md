@@ -22,7 +22,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2e0adb53-7188-4966-9556-fd1424b37b31)
 
-
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ae70c72f-fd1e-4fb9-8538-76da11366f0f)
 
 ### 인증키 복사해 두기
 
