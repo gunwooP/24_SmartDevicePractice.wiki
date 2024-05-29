@@ -32,7 +32,7 @@
 
 ### 데이터 미리 보기
 
-  **-- <pm10Value>, <dataTime>, <pm10Grade> 태그 활용 예정**
+  **-- 아래 3개의 태그 활용 예정**
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/42fdd452-6206-482a-9386-ecf48a7fb11e)
 
