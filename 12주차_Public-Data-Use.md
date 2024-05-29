@@ -2,7 +2,9 @@
 
 ### 가입 및 로그인
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/bf264e7b-8a7f-411a-9993-9dc28f78e2b2)
+      https://www.data.go.kr/index.do
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d09b8b75-f152-45be-91f8-09ee24f1ff9a)
 
 ### 미세먼지 데이터 검색
 
