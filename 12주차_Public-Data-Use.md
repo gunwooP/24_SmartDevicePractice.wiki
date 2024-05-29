@@ -4,7 +4,7 @@
 
       https://www.data.go.kr/index.do
 
-    **위 링크를 통해 공공데이터포털에 접속**
+  **위 링크를 통해 공공데이터포털에 접속**
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d09b8b75-f152-45be-91f8-09ee24f1ff9a)
 
