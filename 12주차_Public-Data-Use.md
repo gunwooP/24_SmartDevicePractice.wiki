@@ -52,6 +52,8 @@
 
 ### images.h 파일 만들기
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/afe6f5a6-1844-48e8-9879-1ce450c75c99)
+
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b200057c-5f74-4ffd-b4a2-bedaceaf06e4)
 
 
