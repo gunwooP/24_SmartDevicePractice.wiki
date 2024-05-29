@@ -32,4 +32,6 @@
 
 ### 데이터 미리 보기
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/42fdd452-6206-482a-9386-ecf48a7fb11e)
+
 ## 📟OLED 디스플레이에 아이콘 표시
