@@ -51,3 +51,7 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b4a6bf29-d362-4fcd-a98f-76e3c2ddba3d)
 
 ### images.h 파일 만들기
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/752eee9e-0f75-4be2-8bda-433188dc7bd0)
+
+
