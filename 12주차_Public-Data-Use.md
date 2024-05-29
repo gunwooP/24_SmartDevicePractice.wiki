@@ -26,6 +26,8 @@
 
 ### 인증키 복사해 두기
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/967e7609-838d-4b8b-a5f2-4d9be1b14286)
+
 ### 데이터 미리 보기
 
 ## 📟OLED 디스플레이에 아이콘 표시
