@@ -39,3 +39,5 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/6df90576-ee5e-412a-a6a5-fcc997f18ae5)
 
 ## 📟OLED 디스플레이에 아이콘 표시
+
+### 이미지 준비하기
