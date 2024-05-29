@@ -42,7 +42,7 @@
 
 ### 이미지 준비하기
 
-  **-- OLED LCD size가 128 x 32 이므로 _하나의 아이콘 당 32 x 32 size로 준비하고 각각의 파일로 저장_**
+  **-- OLED LCD size가 128 x 32 이므로 _하나의 아이콘 당 32 x 32 size로 준비하고 각각의 파일로 저장 (총 4개)_**
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4aa9676d-4cd6-437d-b01e-94e848cb57ba)
 
