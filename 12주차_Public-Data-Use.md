@@ -22,6 +22,8 @@
 
   **-- 활용 목적 입력**
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/2e0adb53-7188-4966-9556-fd1424b37b31)
+
 
 
 ### 인증키 복사해 두기
