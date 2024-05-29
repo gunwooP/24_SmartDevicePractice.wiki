@@ -10,6 +10,8 @@
 
 ### 미세먼지 데이터 검색
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b3767695-d820-449b-99a3-6eed7659b789)
+
 ### 활용 신청
 
 ### 인증키 복사해 두기
