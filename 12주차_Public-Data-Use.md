@@ -17,6 +17,9 @@
 ### 활용 신청
 
   **-- 신청 전에 먼저 회원가입 및 간편 로그인 진행**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fe19d2e7-4309-4cee-8546-88bad7d2ec5e)
+
 ### 인증키 복사해 두기
 
 ### 데이터 미리 보기
