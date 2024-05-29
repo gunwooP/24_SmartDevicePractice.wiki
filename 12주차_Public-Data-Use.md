@@ -48,4 +48,4 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/1d8b68d8-6b76-45a4-b709-42446ca90847)
 
-
+![스크린샷(82)](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/afc2b4ef-3231-43b8-815e-e7942e162f7e)
