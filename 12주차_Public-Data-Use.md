@@ -60,3 +60,6 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4a24ce8f-2425-4922-8290-5ea334c857f5)
 
+### 회로 연결
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5555d9ad-ab08-4113-954e-1a5e952fd7eb)
