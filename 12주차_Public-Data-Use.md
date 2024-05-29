@@ -12,7 +12,7 @@
 
   **-- Open API 데이터 활용**
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b3767695-d820-449b-99a3-6eed7659b789)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/dafc9687-c4c3-4ca0-9883-4cb52ee6e716)
 
 ### 활용 신청
 
