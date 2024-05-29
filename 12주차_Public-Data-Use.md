@@ -58,7 +58,7 @@
 
   **-- 배열 이름 "VeryGood"으로 변경**
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4a24ce8f-2425-4922-8290-5ea334c857f5)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/00f912f9-de23-45f4-9604-ca65fb01c159)
 
 ### 회로 연결
 
