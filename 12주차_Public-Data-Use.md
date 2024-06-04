@@ -129,6 +129,9 @@
 ### 실행 결과
 
 ### 프로젝트 코드 10-2
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/36694c66-8221-470c-bbb3-481658af4e4d)
+
      #include <Wire.h>
      #include <Adafruit_GFX.h>
      #include <Adafruit_SSD1306.h>
