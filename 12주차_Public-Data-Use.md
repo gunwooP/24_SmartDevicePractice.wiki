@@ -68,7 +68,7 @@
 
 ### 프로젝트 코드 2
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/85cadeab-1c56-44b9-957e-021ebebd3e79)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/92c9eede-f8d4-4b87-b17c-c8599ec6677b)
 
      #include <Wire.h>
      #include <Adafruit_GFX.h>
