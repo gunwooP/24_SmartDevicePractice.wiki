@@ -396,3 +396,6 @@
      }
 
 ### 실행 결과
+
+### REST API
+**: REpresentational State Transfer API**
