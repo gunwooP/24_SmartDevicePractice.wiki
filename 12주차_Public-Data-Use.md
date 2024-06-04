@@ -410,6 +410,8 @@ _웹 개발에서 사용되는 프로그래밍 인터페이스를 의미하며 H
 
 _: 액정 표시 장치_
 
-### OLED (Organic 
+**OLED (Organic Light Emitting Diodes)**
+
+_: 유기 발광 다이오드_
 
 ### 파싱
