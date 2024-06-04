@@ -397,6 +397,8 @@
 
 ### 실행 결과
 
+![10-2](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/b2bd731a-0900-4212-b3b4-a8e0480e8517)
+
 ### REST API
 **: REpresentational State Transfer API**
 
