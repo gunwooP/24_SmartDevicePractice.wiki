@@ -129,9 +129,9 @@
 ### 실행 결과
 
 ### 프로젝트 코드 10-2
-#include <Wire.h>
-#include <Adafruit_GFX.h>
-#include <Adafruit_SSD1306.h>
+     #include <Wire.h>
+     #include <Adafruit_GFX.h>
+     #include <Adafruit_SSD1306.h>
 
 #include <WiFi.h>
 #include <time.h>
