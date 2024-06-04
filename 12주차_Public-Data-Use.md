@@ -399,3 +399,7 @@
 
 ### REST API
 **: REpresentational State Transfer API**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3d9911b8-3d68-453b-bfa7-221a18b89714)
+
+웹 개발에서 사용되는 프로그래밍 인터페이스를 의미하며 HTTP 요청을 통해 특정 리소스에 접근하고 데이터를 주고받을 
