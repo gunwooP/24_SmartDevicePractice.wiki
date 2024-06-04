@@ -68,9 +68,9 @@
 
 ### 프로젝트 코드 2
 
-   #include <Wire.h>
-   #include <Adafruit_GFX.h>
-   #include <Adafruit_SSD1306.h>
+     #include <Wire.h>
+     #include <Adafruit_GFX.h>
+     #include <Adafruit_SSD1306.h>
 
 #include "images.h"  // 이미지 파일을 포함하는 헤더 파일
 
