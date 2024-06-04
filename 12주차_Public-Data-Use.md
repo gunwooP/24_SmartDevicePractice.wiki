@@ -174,6 +174,8 @@
 
 ### 실행 결과
 
+![10-1](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ed6b8837-6dd4-4fc3-b171-de9d7a72cc83)
+
 ### 프로젝트 코드 10-2
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/36694c66-8221-470c-bbb3-481658af4e4d)
