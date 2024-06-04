@@ -132,6 +132,8 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/36694c66-8221-470c-bbb3-481658af4e4d)
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/cbfd22b4-55dd-4c9c-b1f7-cd5a8ceb47eb)
+
      #include <Wire.h>
      #include <Adafruit_GFX.h>
      #include <Adafruit_SSD1306.h>
