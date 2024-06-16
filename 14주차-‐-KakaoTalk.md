@@ -40,6 +40,6 @@
 
 * **Redirect URL에 아래 링크를 저장**
 
-     https://www.example.com/oauth
+      https://www.example.com/oauth
 
 ### 3. Access 토큰 발급 받기
