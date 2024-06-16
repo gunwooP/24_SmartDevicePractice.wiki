@@ -11,3 +11,5 @@
      https://dashboard.ngrok.com/signup
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d241e6f8-da9f-4ff5-a253-3c7de521aaf1)
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4bdf0128-fbc4-44ff-a156-1cf2660628d2)
