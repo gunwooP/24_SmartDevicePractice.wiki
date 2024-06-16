@@ -48,5 +48,7 @@
 
 * **동의항목 > 카카오톡 메시지 전송 > 설정**
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/133324c1-9fcf-436e-88b5-53ef9cf16f29)
+
 * **선택 동의 > 동의 목적 > 저장**
 ### 3. Access 토큰 발급 받기
