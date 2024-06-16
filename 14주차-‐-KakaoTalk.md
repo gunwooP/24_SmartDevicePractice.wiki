@@ -18,5 +18,8 @@
 
 ### 2. 앱 등록 및 정보설정
 
-*** 애플리케이션 추가하기**
+**애플리케이션 추가하기**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/86bb681e-af5f-4e0d-a32e-7aa1fd8ed883)
+
 ### 3. Access 토큰 발급 받기
