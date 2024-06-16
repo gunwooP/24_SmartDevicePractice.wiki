@@ -119,3 +119,7 @@
      void loop() {
 
      }
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/e4aa74e2-db7c-4708-8ac6-deab9fc86204)
+
+## 실행 결과
