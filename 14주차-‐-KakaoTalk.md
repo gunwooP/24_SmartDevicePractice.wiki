@@ -22,4 +22,6 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/86bb681e-af5f-4e0d-a32e-7aa1fd8ed883)
 
+* **REST API키 복사해 두기**
+
 ### 3. Access 토큰 발급 받기
