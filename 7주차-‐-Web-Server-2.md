@@ -2,6 +2,8 @@
 
 ## 라이브러리 설치
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ec3e38b8-4941-4217-85ae-6d0c0381e63c)
+
 ## 5-2 코드
 
      // Import required libraries
