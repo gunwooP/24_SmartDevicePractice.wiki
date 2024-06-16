@@ -10,4 +10,4 @@
 
      https://dashboard.ngrok.com/signup
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d9c1d869-2bc0-4598-8b7f-c6ee1aeb13c7)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d241e6f8-da9f-4ff5-a253-3c7de521aaf1)
