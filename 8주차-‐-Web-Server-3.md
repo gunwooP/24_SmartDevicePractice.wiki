@@ -6,4 +6,6 @@
 
 **3. 직접 서버를 호스팅**
 
-## Ngrok가입 
+## Ngrok가입
+
+     https://dashboard.ngrok.com/signup
