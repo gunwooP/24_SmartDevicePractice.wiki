@@ -20,3 +20,6 @@
 
 ## Ngrok 인증키 받기
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/ffd060f3-11fb-4ef9-ba87-0e9dc99adc33)
+
+
