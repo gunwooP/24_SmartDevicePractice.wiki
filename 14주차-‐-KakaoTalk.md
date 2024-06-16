@@ -27,4 +27,7 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/7657ee0c-fe83-4599-8350-57c9b760f6a5)
 
 * **Web 플랫폼 등록**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/15c12343-6983-4efa-9c9b-7a84af77cafd)
+
 ### 3. Access 토큰 발급 받기
