@@ -17,3 +17,6 @@
 ## Ngrok 설치
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/a909403b-7a72-4805-b08c-7a4832c2508b)
+
+## Ngrok 인증키 받기
+
