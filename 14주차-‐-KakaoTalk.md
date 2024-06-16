@@ -10,12 +10,12 @@
 
 ## 카카오톡 앱 설정하기
 
-### 카카오톡 개발자 사이트 가입
+### 1. 카카오톡 개발자 사이트 가입
 
      https://developers.kakao.com/
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/12123bf5-8f8d-4330-a1b8-589a9684e145)
 
-### 앱 등록 및 정보설정
+### 2. 앱 등록 및 정보설정
 
-### Access 토큰 발급 받기
+### 3. Access 토큰 발급 받기
