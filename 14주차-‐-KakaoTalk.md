@@ -52,6 +52,6 @@
 
 * **선택 동의 > 동의 목적 > 저장**
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4fceec55-743c-45b1-a1a4-24954260e3e4)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8891baf0-4bc0-484a-ac57-4618ac275d4d)
 
 ### 3. Access 토큰 발급 받기
