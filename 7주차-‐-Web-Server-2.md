@@ -120,7 +120,7 @@
 
      }
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3dfd34dd-b850-4383-a7d2-b3a02c60e3cb)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/4b094732-ab5a-4f86-b672-2741e199ee30)
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/91b02940-42bd-448f-af0e-ecc5d1f7c001)
 
