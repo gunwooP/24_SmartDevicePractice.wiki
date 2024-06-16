@@ -131,3 +131,7 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/aced16c3-b7c3-4269-af16-c0a9ec2ef3d5)
 
 ## 실행 결과
+
+### IP
+
+### Domain
