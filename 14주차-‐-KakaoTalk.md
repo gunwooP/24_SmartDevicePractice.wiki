@@ -34,4 +34,5 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/31b06a2e-a473-49ce-8d4f-f42d7ca86111)
 
+* **카카오톡 로그인 활성화**
 ### 3. Access 토큰 발급 받기
