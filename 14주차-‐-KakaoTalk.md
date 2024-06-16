@@ -55,3 +55,5 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/8891baf0-4bc0-484a-ac57-4618ac275d4d)
 
 ### 3. Access 토큰 발급 받기
+
+## 프로젝트 코드 1
