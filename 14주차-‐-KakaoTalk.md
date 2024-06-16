@@ -4,4 +4,4 @@
 
 ## 회로 연결
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/fede5b2d-a4a6-4c36-b480-f0c87fa5e236)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/5e24c089-52da-4a07-a9a4-38475db1190c)
