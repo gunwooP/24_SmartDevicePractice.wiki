@@ -132,6 +132,6 @@
 
 ## 실행 결과
 
-### IP
+### IP (Internet Protocol)
 
 ### Domain
