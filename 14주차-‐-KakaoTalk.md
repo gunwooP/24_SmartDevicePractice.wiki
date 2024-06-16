@@ -46,4 +46,7 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/415e80f1-1b88-4b63-8f7b-05e7a9e0a29c)
 
+* **“동의항목” 메뉴-> “카카오톡메시지전송” 항목설정**
+
+ * **“선택동의”로 선택 저장**
 ### 3. Access 토큰 발급 받기
