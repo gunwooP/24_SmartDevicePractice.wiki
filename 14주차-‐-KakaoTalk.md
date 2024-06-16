@@ -42,4 +42,6 @@
 
       https://www.example.com/oauth
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/222b43ff-0e78-46e4-b2be-d1ab99b5361b)
+
 ### 3. Access 토큰 발급 받기
