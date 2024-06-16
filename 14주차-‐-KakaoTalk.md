@@ -44,4 +44,6 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/222b43ff-0e78-46e4-b2be-d1ab99b5361b)
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/415e80f1-1b88-4b63-8f7b-05e7a9e0a29c)
+
 ### 3. Access 토큰 발급 받기
