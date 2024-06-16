@@ -31,4 +31,7 @@
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/15c12343-6983-4efa-9c9b-7a84af77cafd)
 
 * **사이트 도메인 등록**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/31b06a2e-a473-49ce-8d4f-f42d7ca86111)
+
 ### 3. Access 토큰 발급 받기
