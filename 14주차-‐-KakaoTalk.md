@@ -38,6 +38,8 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/d34f0760-0176-432e-ad6b-4df6332f279a)
 
-* **Redirect URL에 “https://www.example.com/oauth” 를 저장**
+* **Redirect URL에 아래 링크를 저장**
+
+     https://www.example.com/oauth
 
 ### 3. Access 토큰 발급 받기
