@@ -18,6 +18,8 @@
       delay(1000);
       }
 
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/26bef190-dfeb-4d24-bef6-89ef4e2b1d7a)
+
 ## 토양 센서값 읽기
 
 ## 카카오톡 앱 설정하기
