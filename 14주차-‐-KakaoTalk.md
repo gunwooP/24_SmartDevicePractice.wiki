@@ -22,7 +22,7 @@
 
 ## 토양 센서값 읽기
 
-![토양 센서값 읽기](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3132871d-eb0c-4dcc-b7fd-ed88387ec89c)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/897538f9-f846-4b39-9cc9-56d07cfbb114)
 
 ## 카카오톡 앱 설정하기
 
