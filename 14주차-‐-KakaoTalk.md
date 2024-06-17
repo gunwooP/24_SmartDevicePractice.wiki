@@ -22,6 +22,8 @@
 
 ## 토양 센서값 읽기
 
+![토양 센서값 읽기](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3132871d-eb0c-4dcc-b7fd-ed88387ec89c)
+
 ## 카카오톡 앱 설정하기
 
 ### 1. 카카오톡 개발자 사이트 가입
