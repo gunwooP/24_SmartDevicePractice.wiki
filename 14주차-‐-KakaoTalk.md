@@ -6,6 +6,18 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/3a70f8d6-0e1f-4697-a62b-f6a2f837c32e)
 
+## Arduino 코드
+
+     const intsoilSensorPin = 34;
+      voidsetup(){
+      Serial.begin(115200);
+      }
+      voidloop(){
+      Serial.print("토양습도센서값:");
+      Serial.println(analogRead(soilSensorPin));
+      delay(1000);
+      }
+
 ## 토양 센서값 읽기
 
 ## 카카오톡 앱 설정하기
