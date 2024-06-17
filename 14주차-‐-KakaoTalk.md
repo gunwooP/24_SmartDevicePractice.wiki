@@ -74,7 +74,7 @@
 
 **• Redirect URI로 인가 코드(Authorization code) 전달받기** 
 
-**-- 브라우져 주소창에서 code= 이후의 값을 복사해 둡니다**
+**-- 브라우저 주소창에서 code= 이후의 값을 복사해 둡니다**
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/eb496512-d637-49bb-a108-c798d7943505)
 
