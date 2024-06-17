@@ -78,6 +78,9 @@
 
 ![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/eb496512-d637-49bb-a108-c798d7943505)
 
+**• Refresh 토큰 및 Access 토큰 받기**
+
+
 ## 프로젝트 코드 1
 
 ## 프로젝트 코드 2
