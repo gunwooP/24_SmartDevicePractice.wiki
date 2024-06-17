@@ -73,6 +73,9 @@
 ### 3. Access 토큰 발급 받기
 
 **• Redirect URI로 인가 코드(Authorization code) 전달받기**
+
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/eb496512-d637-49bb-a108-c798d7943505)
+
 ## 프로젝트 코드 1
 
 ## 프로젝트 코드 2
