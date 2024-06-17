@@ -18,7 +18,7 @@
       delay(1000);
       }
 
-![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/26bef190-dfeb-4d24-bef6-89ef4e2b1d7a)
+![image](https://github.com/gunwooP/24_SmartDevicePractice/assets/87624864/28760b08-7cb5-4630-a353-5e9408f60002)
 
 ## 토양 센서값 읽기
 
